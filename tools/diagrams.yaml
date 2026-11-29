@@ -731,3 +731,56 @@ diagrams:
       text: 응. 답할 때 지나온 *관계 경로*를 근거로 보여 주면 검증도 쉬워져 👍
       side: right
     note: 사실 찾기는 벡터 검색, 관계를 여러 번 건너는 질문은 그래프 검색 — 둘을 섞으면 하이브리드
+
+  # ---------- 책 소개 4컷 (README) ----------
+  - file: intro-comic.png
+    style: fun
+    kicker: VOL.4 · LLM × 온톨로지
+    layout: comic
+    columns: 2
+    title: 'AI에게 *지식의 지도*를 — 이 책 4컷 미리 보기'
+    subtitle: 헷갈리는 AI를 똑똑하게 만드는 법 (가상의 이야기)
+    panels:
+    - color: red
+      sfx: 엥?
+      scene: 🐣 🤖 🏝️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '"자바 개발자 채용 공고 찾아 줘" 했더니 인도네시아 섬 관광 정보가…'
+      - who: 🤖
+        side: right
+        text: 자바섬은 커피로 유명합니다! ☕
+      caption: 01장 · 단어만 보면 AI도 헷갈립니다
+    - color: violet
+      scene: 🧠 🏷️ 🔗
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '"자바는 프로그래밍 언어다"처럼 개념과 관계를 정의한 게 온톨로지야.'
+      - who: 🐣
+        side: right
+        text: RDF·OWL·SKOS가 그걸 적는 표준이군요!
+      caption: 02장 · 표준과 언어
+    - color: teal
+      scene: 🕸️ 🔍 🗂️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 문서에서 개념을 뽑아 지식그래프로 연결했어요. LLM이 도와주니까 빨라요!
+      - who: 🦊
+        side: right
+        text: 대신 사람이 검토하는 단계는 꼭 넣고.
+      caption: 03~04장 · 지식그래프와 LLM으로 온톨로지 만들기
+    - color: emerald
+      sfx: 정답!
+      scene: 🤖 🕸️ ✅
+      bubbles:
+      - who: 🤖
+        side: left
+        text: 그래프의 관계를 따라 근거를 찾았어요. 자바 개발자 공고 3건입니다.
+      - who: 🐣
+        side: right
+        text: 이게 GraphRAG구나! 근거까지 보여 주네요.
+      caption: 05~08장 · GraphRAG, 시스템 설계, 평가, 실전 프로젝트
+    note: 관계가 분명한 지식을 근거로 쓰면 환각이 줄고 답의 출처를 보여 줄 수 있습니다
