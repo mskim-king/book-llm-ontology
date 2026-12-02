@@ -18,13 +18,13 @@
 
 | 용도 | 도구 | 특징 | 이 책에서 |
 |---|---|---|---|
-| 온톨로지 편집 | Protégé | 스탠퍼드에서 만든 무료 OWL 편집기, 추론기 연동 | — |
-| 파이썬 RDF 처리 | rdflib | RDF 읽기·쓰기, SPARQL 실행 | 모든 예제 |
-| 데이터 검증 | pySHACL | 파이썬 SHACL 검사기 | 02-4 |
+| 온톨로지 편집 | **Protégé** | 스탠퍼드에서 만든 무료 OWL 편집기, 추론기 연동 | — |
+| 파이썬 RDF 처리 | **rdflib** | RDF 읽기·쓰기, SPARQL 실행 | 모든 예제 |
+| 데이터 검증 | **pySHACL** | 파이썬 SHACL 검사기 | 02-4 |
 | RDFS·OWL 추론 | OWL-RL (파이썬) | RDFS·OWL RL 수준 추론 | 02-2 소개 |
-| 트리플스토어 | Apache Jena Fuseki | 오픈소스 SPARQL 서버 | 03-1 소개 |
-| 트리플스토어 | GraphDB, Virtuoso 등 | 추론·대용량 지원 제품 | 03-1 소개 |
-| 그래프DB | Neo4j, Memgraph 등 | 속성 그래프, Cypher | 03-3 |
+| 트리플스토어 | **Apache Jena Fuseki** | 오픈소스 SPARQL 서버 | 03-1 소개 |
+| 트리플스토어 | **GraphDB**, **Virtuoso** 등 | 추론·대용량 지원 제품 | 03-1 소개 |
+| 그래프DB | **Neo4j**, **Memgraph** 등 | 속성 그래프, Cypher | 03-3 |
 | 공개 지식그래프 | Wikidata | 누구나 편집하는 대규모 지식그래프, SPARQL 질의 서비스 | — |
 
 ## 설치 (이 책 예제)
