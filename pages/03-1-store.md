@@ -54,7 +54,7 @@ CREATE (b:Company {name: "B소재"})-[:SUPPLIES_TO {since: 2023}]->(a:Company {n
 | 표준 연계 | 공공데이터·위키데이터 등 RDF 데이터와 바로 연결 | 변환 필요 |
 | 추론 | RDFS·OWL 추론 지원 제품 많음 | 보통 직접 구현 |
 | 개발 편의 | 학습 곡선이 있음 | 직관적, 개발자 친숙 |
-| 대표 제품 예 | Apache Jena Fuseki, GraphDB, Virtuoso | Neo4j, Memgraph |
+| 대표 제품 예 | **Apache Jena Fuseki**, **GraphDB**, **Virtuoso** | **Neo4j**, **Memgraph** |
 
 > 제품 기능과 라이선스는 자주 바뀝니다. 부록 90-1 도구 비교에서 확인 날짜와 함께 관리합니다.
 
@@ -66,7 +66,7 @@ CREATE (b:Company {name: "B소재"})-[:SUPPLIES_TO {since: 2023}]->(a:Company {n
 | OWL 추론이 중요함 | 트리플스토어 |
 | 서비스 개발팀이 빠르게 만들어야 함, 추천·탐색 기능 중심 | 그래프DB |
 | 관계에 날짜·가중치 같은 속성을 많이 붙임 | 그래프DB |
-| 아직 모르겠음, 작게 시작 | 파이썬 rdflib(메모리)로 시작해 규모가 커지면 결정 |
+| 아직 모르겠음, 작게 시작 | 파이썬 **rdflib**(메모리)로 시작해 규모가 커지면 결정 |
 
 ## 실무 체크포인트
 

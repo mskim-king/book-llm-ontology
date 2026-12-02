@@ -54,7 +54,7 @@ SELECT ?column ?technique WHERE {
 }
 ```
 
-**실행 결과** (rdflib로 실행)
+**실행 결과** (**rdflib**로 실행)
 
 ```text
 birth_date | 범주화
