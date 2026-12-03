@@ -1,0 +1,57 @@
+# 시리즈 교차 링크 — 이 파일을 고치고 python generate.py (또는 python tools/crosslinks.py) 실행
+# 페이지별로 '📚 시리즈 함께 보기' 상자를 만듭니다. 제목·장 번호는 위키독스 목차에서 자동으로 가져옵니다.
+#   book: ai | pseudonym | quant | ontology
+#   id:   위키독스 페이지 번호 (책 첫 페이지로 보내려면 id 를 빼거나 책 번호를 적음)
+#   chapter: 대상 페이지가 사라졌을 때 대신 보낼 장 번호 (예: "05")
+#   why:  독자에게 보여 줄 한 줄 설명
+pages:
+  01-4-why-llm:
+  - to:
+    - book: ai
+      id: 496187
+      chapter: '01'
+      why: LLM이 다음 말을 예측하는 원리
+    - book: ai
+      id: 496189
+      chapter: '01'
+      why: LLM이 모르는 것을 그럴듯하게 지어내는 이유
+  04-1-concept-extract:
+  - to:
+    - book: ai
+      id: 495840
+      chapter: '02'
+      why: 추출 프롬프트를 탄탄하게 쓰는 기본기
+  05-1-schema-guided:
+  - to:
+    - book: ai
+      id: 496520
+      chapter: '03'
+      why: 정해진 형식으로 답받는 기본 요령
+  05-3-grounding:
+  - to:
+    - book: ai
+      id: 496189
+      chapter: '01'
+      why: 사용자 쪽에서 하는 검증 습관
+    - book: ai
+      id: 496540
+      chapter: 08
+      why: 내보내기 전 6단계 점검
+  06-5-model-roles:
+  - to:
+    - book: ai
+      id: 497792
+      chapter: 09
+      why: 최신 모델 순위와 장단점
+  08-1-finance:
+  - to:
+    - book: quant
+      id: 499942
+      chapter: 09
+      why: 같은 공급망 데이터로 투자 팩터 만들기
+  08-2-privacy:
+  - to:
+    - book: pseudonym
+      id: 496550
+      chapter: '01'
+      why: 개인정보 항목 분류의 법적 기준
