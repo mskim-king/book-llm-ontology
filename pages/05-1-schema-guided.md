@@ -113,11 +113,13 @@ ex:suppliesTo rdfs:comment "주어 회사가 목적어 회사에 부품·소재�
 | 주어·목적어 유형이 맞나 | 근무한다: 사람 → 회사 인데 회사 → 회사 → 반려 |
 | 근거 문장이 원문에 있나 | evidence 문장을 원문에서 검색해 확인 |
 
+<!-- crosslinks:start -->
 [[TIP("📚 시리즈 함께 보기")]]
 
 - 『AI 300% 활용법』 [03-6. 표·JSON 등 구조화된 출력 받기](https://wikidocs.net/496520) — 정해진 형식으로 답받는 기본 요령
 
 [[/TIP]]
+<!-- crosslinks:end -->
 
 ## 실무 체크포인트
 
