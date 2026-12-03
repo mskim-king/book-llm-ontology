@@ -1216,3 +1216,218 @@ diagrams:
         text: '손으로 프롬프트를 고칠 일이 없지. 이게 스키마 기반의 힘이야.'
       caption: 온톨로지가 바뀌면 양식도 자동으로
     note: 모든 사실에 근거 문장을 받고, 문서에 없는 내용은 추측하지 말라고 지시하세요
+
+  # ---------- 공감 예시 만화 (2026-11) ----------
+
+  - file: p07-1-comic-exam.png
+    kicker: 07-1 · 온톨로지 품질 지표
+    layout: comic
+    columns: 2
+    title: 'LLM의 *받아쓰기 시험* 채점 — 4컷'
+    subtitle: 정밀도와 재현율, 무엇이 더 중요할까? (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🐣 📝 🤖
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'LLM이 뽑은 트리플이 얼마나 맞는지 어떻게 알아요?'
+      - who: 🦊
+        side: right
+        text: '사람이 만든 정답 세트와 비교해. 받아쓰기 시험 채점처럼.'
+      caption: 정답지가 있어야 채점
+    - color: amber
+      scene: ✅ ❌ 🎯
+      bubbles:
+      - who: 🤖
+        side: left
+        text: '4개를 적었고 그중 3개가 정답이에요. 정밀도 0.75!'
+      - who: 🦊
+        side: right
+        text: '틀린 1개(B소재 → F모터스)는 환각이야.'
+      caption: 정밀도 · 쓴 것 중 맞은 비율
+    - color: teal
+      scene: 📋 🕳️ 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '정답 4개 중 3개를 찾았으니 재현율도 0.75네요.'
+      - who: 🦊
+        side: right
+        text: '놓친 1개(A전자 → 스마트폰 X)는 프롬프트나 문서 처리의 빈틈을 알려 줘.'
+      caption: 재현율 · 정답 중 찾아낸 비율
+    - color: emerald
+      scene: ⚖️ 🗂️ ✅
+      sfx: 선택!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '지식그래프에 자동으로 넣으면 정밀도, 사람이 검토할 후보면 재현율!'
+      - who: 🦊
+        side: right
+        text: '정확해. 숫자와 함께 틀린·놓친 사례를 같이 봐야 고칠 곳이 보여.'
+      caption: 용도에 따라 중요도가 다르다
+    note: 평가에는 사람이 만든 정답 세트가 필요합니다 — 문서 20~50개로 시작하세요
+
+  - file: p02-3-chat-terms.png
+    kicker: 02-3 · SKOS로 용어 체계 만들기
+    layout: chat
+    title: '"배터리"로 찾았는데 *왜 안 나와요*?'
+    subtitle: 대표어·동의어·상하위어로 검색어 정리하기 (가상의 대화)
+    chat_title: 💬 사내 검색 개선 TF
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: '사내 검색에서 "배터리"로 찾으면 "2차전지 시장 보고서"가 안 나와요 😢'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '같은 개념을 부서마다 다르게 부르니까 그래. SKOS로 *대표어*와 *동의어*를 정리하자.'
+      side: right
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: '대표어는 2차전지, 동의어는 배터리·축전지… 이렇게요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '응. 검색어가 들어오면 대표어로 바꿔서 찾으면 돼. 양극재·음극재는 2차전지 소재의 *하위어*로.'
+      side: right
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: '용어집에 없는 "반도체"는요?'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그대로 두고 *후보 목록*에 모아. 자주 나오면 용어집에 추가하는 거야.'
+      side: right
+    note: LLM에게 요약을 맡길 때도 용어집의 대표어로만 쓰라고 하면 용어가 통일됩니다
+
+  - file: p02-4-comic-gate.png
+    kicker: 02-4 · SHACL로 데이터 검증하기
+    layout: comic
+    columns: 2
+    title: '지식그래프 *입구의 검문소* — SHACL 4컷'
+    subtitle: 잘못된 데이터는 들어오기 전에 막습니다 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 🕸️ 😵
+      sfx: 오류!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 'LLM이 뽑은 데이터를 그대로 넣었더니, 챗봇이 이상한 답을 해요.'
+      - who: 🦊
+        side: right
+        text: '지식그래프가 틀리면 그걸 근거로 한 답도 틀려. 입구에 검문소를 세우자.'
+      caption: 잘못된 데이터가 들어오면
+    - color: indigo
+      scene: 📋 🔢 🏷️
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '회사에는 이름이 꼭 있어야 하고, 설립연도는 1800 이상 정수 하나, 공급 대상은 회사.'
+      - who: 🐣
+        side: right
+        text: 'SHACL 규칙으로 적어 두는 거죠!'
+      caption: 규칙 정하기
+    - color: amber
+      scene: 🚧 ❌ 📨
+      sfx: 검문!
+      bubbles:
+      - who: 🤖
+        side: left
+        text: '공급 대상은 회사여야 합니다. 설립연도는 1800 이상의 정수 하나여야 합니다. 이름이 없습니다.'
+      - who: 🐣
+        side: right
+        text: '어디가 왜 틀렸는지 바로 알려 주네요!'
+      caption: 규칙을 어기면 메시지로
+    - color: emerald
+      scene: ✅ 🕸️ 😌
+      sfx: 통과!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '책 예제 데이터는 규칙을 모두 지켜서 통과했어요.'
+      - who: 🦊
+        side: right
+        text: '추론은 새 사실을 만들고, SHACL은 잘못된 데이터를 막아. 역할이 달라.'
+      caption: 통과한 데이터만 입장
+    note: SHACL은 '들어와도 되는가'를 검사합니다 — 새 데이터를 넣을 때마다 자동으로 돌리세요
+
+  - file: p03-1-chat-store.png
+    kicker: 03-1 · 트리플스토어 vs 그래프 데이터베이스
+    layout: chat
+    title: '그래서 *어디에* 저장해요?'
+    subtitle: 무엇과 연결하고 누가 쓰는지로 고르기 (가상의 대화)
+    chat_title: 💬 지식그래프 프로젝트방
+    messages:
+    - name: 개발자 하늘
+      avatar: 🐣
+      text: '지식그래프 저장소로 트리플스토어랑 그래프DB 중에 뭐가 더 좋아요? 🤔'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '정답은 없어. *무엇과 연결하고, 누가 쓰는지*로 골라.'
+      side: right
+    - name: 개발자 하늘
+      avatar: 🐣
+      text: '우리는 공공 의료 표준 용어랑 연결해야 하고, OWL 추론도 쓰고 싶어요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그럼 RDF·SPARQL 표준을 그대로 쓰는 *트리플스토어* 쪽이 유리해.'
+      side: right
+    - name: 개발자 하늘
+      avatar: 🐣
+      text: '옆 팀은 추천 서비스를 빨리 만들어야 하고, 관계마다 날짜·가중치를 많이 붙인대요.'
+    - name: 선배 도윤
+      avatar: 🦊
+      text: '그 팀엔 관계에 속성을 바로 붙이는 *그래프DB*가 맞을 수 있어. 같은 회사라도 답이 달라.'
+      side: right
+    note: 제품 기능과 라이선스는 자주 바뀝니다 — 부록 90-1에서 확인 날짜와 함께 확인하세요
+
+  - file: p06-6-comic-blueprint.png
+    kicker: 06-6 · 설계 원칙과 체크리스트
+    layout: comic
+    columns: 2
+    title: '집 짓기로 보는 *설계 원칙* — 4컷'
+    subtitle: 지식 시스템도 설계도부터 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🐣 🏗️ 😵
+      sfx: 와르르!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '회사 지식을 다 넣는 거대한 온톨로지부터 만들었는데, 아무도 안 써요…'
+      - who: 🦊
+        side: right
+        text: '누가 어떤 질문을 할지부터 정했어야 해. 원칙 1, 질문에서 시작.'
+      caption: 질문 없이 짓기 시작하면
+    - color: indigo
+      scene: 📐 🤝 📋
+      bubbles:
+      - who: 🦊
+        side: left
+        text: '추출·검색·답변·검증이 모두 같은 정의를 따르게 해. 계약서처럼.'
+      - who: 🐣
+        side: right
+        text: '단계마다 용어가 다르면 오류가 나는 거군요.'
+      caption: 온톨로지는 계약서
+    - color: amber
+      scene: 🔌 🔄 🧪
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '새 LLM이 나오면 시스템을 다 다시 만들어야 해요?'
+      - who: 🦊
+        side: right
+        text: '역할 명세와 평가 기준이 있으면 모델만 갈아 끼우고 같은 평가로 비교하면 돼.'
+      caption: 부품처럼 교체 가능하게
+    - color: emerald
+      scene: 🧑‍⚖️ 📊 ✅
+      sfx: 완공!
+      bubbles:
+      - who: 🐣
+        side: left
+        text: '새 지식은 사람이 검토하고, 바꿀 때마다 같은 평가 세트로 측정할게요.'
+      - who: 🦊
+        side: right
+        text: '"좋아진 것 같다"가 아니라 숫자로 말하는 시스템이 되는 거야.'
+      caption: 사람 검토 고리 + 평가 내장
+    note: 설계서 템플릿을 채우면 프로젝트 첫 회의 자료가 됩니다 — 막히면 원칙과 연결된 장으로 돌아가세요
