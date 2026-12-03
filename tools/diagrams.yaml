@@ -10,7 +10,7 @@ diagrams:
     kicker: CHAPTER 01 · 온톨로지 기초
     layout: triple
     title: 지식을 *주어–관계–목적어*로
-    subtitle: 온톨로지는 개념과 관계를 컴퓨터가 이해할 수 있게 정리한 지식 지도입니다
+    subtitle: 온톨로지는 *개념과 관계*를 컴퓨터가 이해할 수 있게 정리한 지식 지도입니다
     rows:
       - { s: { label: 서울, type: 도시, color: violet }, p: 수도이다, o: { label: 대한민국, type: 국가, color: pink } }
       - { s: { label: 도시, type: 클래스, color: indigo }, p: 하위 클래스, o: { label: 장소, type: 클래스, color: cyan } }
@@ -21,10 +21,10 @@ diagrams:
     kicker: CHAPTER 02 · 표준과 언어
     layout: stack
     title: 온톨로지 *표준 스택*
-    subtitle: 아래층 위에 위층이 쌓이는 구조입니다
+    subtitle: '*아래층 위에 위층*이 쌓이는 구조입니다'
     layers:
-      - { icon: "✅", title: SHACL, desc: "데이터가 규칙(형태)을 지키는지 검증", color: emerald }
-      - { icon: "🧠", title: OWL, desc: "추론 가능한 풍부한 의미: 동치·제약·속성 특성", color: violet }
+      - { icon: "✅", title: SHACL, desc: "데이터가 *규칙(형태)을 지키는지 검증*", color: emerald }
+      - { icon: "🧠", title: OWL, desc: "*추론 가능한 풍부한 의미*: 동치·제약·속성 특성", color: violet }
       - { icon: "🗂️", title: RDFS · SKOS, desc: "클래스·속성 계층(RDFS), 용어 체계·동의어(SKOS)", color: indigo }
       - { icon: "🔗", title: RDF, desc: "모든 지식을 (주어, 관계, 목적어) 트리플로 표현", color: pink }
 
@@ -36,8 +36,8 @@ diagrams:
     left:
       title: 트리플스토어 + SPARQL
       items:
-        - "RDF 표준 기반, 다른 데이터와 연결 쉬움"
-        - "OWL 추론과 함께 쓰기 좋음"
+        - "RDF 표준 기반, *다른 데이터와 연결 쉬움*"
+        - "*OWL 추론*과 함께 쓰기 좋음"
         - "공공·학술 데이터에서 많이 사용"
     right:
       title: 그래프DB + Cypher
@@ -52,8 +52,8 @@ diagrams:
     layout: flow
     title: LLM과 함께 *온톨로지 만들기*
     steps:
-      - { icon: "📄", title: 문서 준비, desc: "도메인 문서·\n용어집 모으기", color: indigo }
-      - { icon: "🔍", title: 개념 추출, desc: "LLM이 핵심 개념·\n동의어 후보 추출", color: violet }
+      - { icon: "📄", title: 문서 준비, desc: "도메인 문서·\n*용어집 모으기*", color: indigo }
+      - { icon: "🔍", title: 개념 추출, desc: "LLM이 핵심 개념·\n*동의어 후보 추출*", color: violet }
       - { icon: "🔗", title: 관계 추출, desc: "개념 사이 관계를\n트리플로 생성", color: pink }
       - { icon: "🧑‍🔬", title: 사람 검토, desc: "전문가가 승인·\n수정·병합", color: amber }
       - { icon: "✅", title: 검증, desc: "SHACL·추론기로\n일관성 점검", color: emerald }
@@ -63,10 +63,10 @@ diagrams:
     kicker: CHAPTER 05 · 온톨로지로 LLM 강화
     layout: flow
     title: "*GraphRAG* 동작 방식"
-    subtitle: 질문과 관련된 지식그래프 부분을 찾아 LLM에게 근거로 제공합니다
+    subtitle: 질문과 관련된 지식그래프 부분을 찾아 LLM에게 *근거로 제공*합니다
     steps:
-      - { icon: "❓", title: 질문, desc: "사용자 질문에서\n개체·관계 파악", color: indigo }
-      - { icon: "🕸️", title: 그래프 탐색, desc: "관련 노드와\n이웃 관계 검색", color: violet }
+      - { icon: "❓", title: 질문, desc: "사용자 질문에서\n*개체·관계 파악*", color: indigo }
+      - { icon: "🕸️", title: 그래프 탐색, desc: "관련 노드와\n*이웃 관계 검색*", color: violet }
       - { icon: "📚", title: 근거 구성, desc: "찾은 사실을\n문맥으로 정리", color: pink }
       - { icon: "💬", title: 답변 생성, desc: "LLM이 근거를\n인용하며 답변", color: emerald }
 
@@ -76,8 +76,8 @@ diagrams:
     columns: 3
     title: 무엇을 *평가*하나
     cards:
-      - { icon: "🎯", title: 정확성, desc: "추출한 개념·관계가\n실제로 맞는가", color: violet }
-      - { icon: "🧩", title: 완전성, desc: "필요한 개념과 관계가\n빠짐없이 있는가", color: indigo }
+      - { icon: "🎯", title: 정확성, desc: "추출한 개념·관계가\n*실제로 맞는가*", color: violet }
+      - { icon: "🧩", title: 완전성, desc: "필요한 개념과 관계가\n*빠짐없이 있는가*", color: indigo }
       - { icon: "⚖️", title: 일관성, desc: "서로 모순되는\n정의가 없는가", color: emerald }
 
   - file: ch07-projects.png
@@ -86,8 +86,8 @@ diagrams:
     columns: 3
     title: 세 가지 *실전 프로젝트*
     cards:
-      - { icon: "💹", title: 금융 온톨로지, desc: "기업·산업·공급망 관계\n→ 퀀트 투자 아이디어", color: indigo }
-      - { icon: "🔐", title: 개인정보 온톨로지, desc: "개인정보 항목·식별 위험\n→ 가명처리 자동화", color: pink }
+      - { icon: "💹", title: 금융 온톨로지, desc: "기업·산업·공급망 관계\n→ *퀀트 투자 아이디어*", color: indigo }
+      - { icon: "🔐", title: 개인정보 온톨로지, desc: "개인정보 항목·식별 위험\n→ *가명처리 자동화*", color: pink }
       - { icon: "🏢", title: 사내 지식 온톨로지, desc: "조직·업무·문서 관계\n→ 사내 질의응답", color: violet }
 
   - file: ch08-trends.png
@@ -95,8 +95,8 @@ diagrams:
     layout: flow
     title: 동향을 *기록*하는 방법
     steps:
-      - { icon: "📰", title: 수집, desc: "논문·도구 릴리스\n소식 메모", color: violet }
-      - { icon: "🧪", title: 실험, desc: "책의 예제에\n직접 적용", color: pink }
+      - { icon: "📰", title: 수집, desc: "논문·도구 릴리스\n*소식 메모*", color: violet }
+      - { icon: "🧪", title: 실험, desc: "책의 예제에\n*직접 적용*", color: pink }
       - { icon: "📝", title: 기록, desc: "업데이트 노트에\n변화와 근거 기록", color: indigo }
 
   - file: ch90-appendix.png
@@ -105,18 +105,18 @@ diagrams:
     columns: 2
     title: 부록 *활용법*
     cards:
-      - { icon: "🧰", title: 도구 비교, desc: "편집기·트리플스토어·그래프DB·\n라이브러리 비교", color: violet }
-      - { icon: "📖", title: 용어집, desc: "트리플·클래스·IRI·추론 등\n핵심 용어 풀이", color: pink }
+      - { icon: "🧰", title: 도구 비교, desc: "편집기·트리플스토어·그래프DB·\n*라이브러리 비교*", color: violet }
+      - { icon: "📖", title: 용어집, desc: "트리플·클래스·IRI·추론 등\n*핵심 용어 풀이*", color: pink }
 
   # ---------- 페이지 이미지 ----------
   - file: p01-3-taxonomy.png
     kicker: 01-3 · 택소노미·시소러스와의 차이
     layout: stack
     title: 지식 표현의 *단계*
-    subtitle: 위로 갈수록 표현할 수 있는 의미가 풍부해집니다
+    subtitle: 위로 갈수록 표현할 수 있는 *의미가 풍부해집니다*
     layers:
-      - { icon: "🧠", title: 온톨로지, desc: "개념 + 다양한 관계 + 규칙 → 추론 가능 (예: 의사는 사람이다, 환자를 진료한다)", color: violet }
-      - { icon: "📚", title: 시소러스, desc: "상하위 + 동의어·관련어 (예: 자동차 = 승용차, 관련: 도로)", color: pink }
+      - { icon: "🧠", title: 온톨로지, desc: "개념 + 다양한 관계 + 규칙 → *추론 가능* (예: 의사는 사람이다, 환자를 진료한다)", color: violet }
+      - { icon: "📚", title: 시소러스, desc: "상하위 + *동의어·관련어* (예: 자동차 = 승용차, 관련: 도로)", color: pink }
       - { icon: "🌳", title: 택소노미, desc: "상하위 분류만 (예: 동물 → 포유류 → 고양이)", color: indigo }
       - { icon: "🏷️", title: 용어 목록, desc: "단어 나열 (예: 고객, 주문, 상품)", color: slate }
 
@@ -127,11 +127,11 @@ diagrams:
     kicker: 02-1 · RDF와 트리플
     layout: compare
     title: 같은 사실, *두 가지 표기*
-    subtitle: 표 형식으로 생각한 사실을 Turtle 문법으로 적으면 컴퓨터가 읽을 수 있습니다
+    subtitle: 표 형식으로 생각한 사실을 *Turtle 문법*으로 적으면 컴퓨터가 읽을 수 있습니다
     left:
       title: 사람이 쓰는 말
       items:
-        - "A전자는 회사다"
+        - "*A전자는 회사다*"
         - "A전자의 이름은 'A전자'다"
         - "B소재는 A전자에 공급한다"
     right:
@@ -145,22 +145,22 @@ diagrams:
     kicker: 02-2 · RDFS와 OWL
     layout: flow
     title: 적힌 사실 + 규칙 = *새로운 사실*
-    subtitle: 추론은 직접 적지 않은 사실을 규칙에서 이끌어 냅니다
+    subtitle: 추론은 *직접 적지 않은 사실*을 규칙에서 이끌어 냅니다
     steps:
       - { icon: "📝", title: 적힌 사실, desc: "김민준은 직원이다\nA전자는 C전자와\n경쟁한다", color: indigo }
-      - { icon: "📏", title: 규칙, desc: "직원 ⊂ 사람\n경쟁한다는\n대칭 관계", color: violet }
+      - { icon: "📏", title: 규칙, desc: "*직원 ⊂ 사람*\n경쟁한다는\n*대칭 관계*", color: violet }
       - { icon: "✨", title: 추론 결과, desc: "김민준은 사람이다\nC전자는 A전자와\n경쟁한다", color: pink }
 
   - file: p02-4-shacl.png
     kicker: 02-4 · SHACL
     layout: compare
     title: SHACL이 *잡아내는* 오류
-    subtitle: 규칙(Shape)을 정해 두면 잘못된 데이터를 자동으로 찾아냅니다
+    subtitle: 규칙(Shape)을 정해 두면 잘못된 데이터를 *자동으로 찾아냅니다*
     left:
       title: 들어온 데이터
       items:
-        - "E전자 — 이름 없음"
-        - "E전자 설립연도 = 1750"
+        - "E전자 — *이름 없음*"
+        - "E전자 설립연도 = *1750*"
         - "E전자 —공급한다→ 서울(도시)"
     right:
       title: SHACL 검증 메시지
@@ -173,7 +173,7 @@ diagrams:
     kicker: 03-2 · SPARQL 기초
     layout: triple
     title: 관계를 *여러 단계* 따라가기
-    subtitle: "질문: A전자 공급망 기업 중 경쟁사 C전자에도 납품하는 곳은?"
+    subtitle: "질문: A전자 공급망 기업 중 *경쟁사 C전자에도 납품하는 곳은?*"
     rows:
       - { s: { label: D화학, type: 2단계 공급사, color: violet }, p: 공급한다, o: { label: B소재, type: 1단계 공급사, color: indigo } }
       - { s: { label: B소재, type: 1단계 공급사, color: indigo }, p: 공급한다, o: { label: A전자, type: 기준 회사, color: pink } }
@@ -185,8 +185,8 @@ diagrams:
     layout: flow
     title: 질문에서 시작하는 *모델링 5단계*
     steps:
-      - { icon: "❓", title: 질문 목록, desc: "답하고 싶은\n질문 10개 쓰기", color: indigo }
-      - { icon: "🏷️", title: 개념 고르기, desc: "질문에 나온\n명사 → 클래스", color: violet }
+      - { icon: "❓", title: 질문 목록, desc: "답하고 싶은\n*질문 10개 쓰기*", color: indigo }
+      - { icon: "🏷️", title: 개념 고르기, desc: "질문에 나온\n*명사 → 클래스*", color: violet }
       - { icon: "🔗", title: 관계 정하기, desc: "질문에 나온\n동사 → 속성", color: pink }
       - { icon: "🗃️", title: 데이터 채우기, desc: "샘플 데이터\n20~50개", color: amber }
       - { icon: "✅", title: 질의로 검증, desc: "처음 질문이\nSPARQL로 풀리나", color: emerald }
@@ -197,8 +197,8 @@ diagrams:
     columns: 3
     title: LLM에게 *개념 후보*를 받는 세 가지 방법
     cards:
-      - { icon: "📄", title: 문서에서 명사 추출, desc: "자주 나오는 핵심 용어와\n정의 문장을 함께 뽑기", color: indigo }
-      - { icon: "🧩", title: 동의어 묶기, desc: "같은 개념의 다른 표현을\n하나의 대표어로 묶기", color: violet }
+      - { icon: "📄", title: 문서에서 명사 추출, desc: "자주 나오는 핵심 용어와\n*정의 문장*을 함께 뽑기", color: indigo }
+      - { icon: "🧩", title: 동의어 묶기, desc: "같은 개념의 다른 표현을\n*하나의 대표어로 묶기*", color: violet }
       - { icon: "🌳", title: 상하위 제안, desc: "개념 사이의 상하위\n관계 후보 제안받기", color: pink }
     note: "후보에는 반드시 근거 문장을 붙이게 하고, 최종 결정은 사람이 합니다"
 
@@ -207,8 +207,8 @@ diagrams:
     layout: flow
     title: LLM 추출 결과 *검토 파이프라인*
     steps:
-      - { icon: "🤖", title: LLM 추출, desc: "트리플 +\n근거 문장", color: indigo }
-      - { icon: "🧮", title: 자동 검사, desc: "허용 관계?\n근거가 원문에?\n기존 개체?", color: violet }
+      - { icon: "🤖", title: LLM 추출, desc: "트리플 +\n*근거 문장*", color: indigo }
+      - { icon: "🧮", title: 자동 검사, desc: "*허용 관계?*\n근거가 원문에?\n기존 개체?", color: violet }
       - { icon: "✅", title: 자동 반영, desc: "모든 검사 통과한\n사실만", color: emerald }
       - { icon: "🧑‍🔬", title: 사람 검토, desc: "새 개체·새 관계·\n환각 의심", color: amber }
       - { icon: "📒", title: 기록, desc: "누가·언제·왜\n승인했는지", color: pink }
@@ -221,8 +221,8 @@ diagrams:
       title: 근거 없는 답
       items:
         - "A전자의 공급사는 B소재와 F모터스입니다"
-        - "출처를 확인할 방법이 없음"
-        - "F모터스는 데이터에 없는 회사(환각)"
+        - "*출처를 확인할 방법이 없음*"
+        - "F모터스는 *데이터에 없는 회사(환각)*"
     right:
       title: 지식그래프 근거로 답
       items:
@@ -237,18 +237,18 @@ diagrams:
     title: 추출 품질을 재는 *세 가지 숫자*
     subtitle: "예시: 정답 4개, 추출 4개, 맞힌 것 3개"
     cards:
-      - { icon: "🎯", title: 정밀도 0.75, desc: "뽑은 것 중 맞은 비율\n= 3 ÷ 4\n\n낮으면 환각이 많음", color: violet }
-      - { icon: "🧺", title: 재현율 0.75, desc: "정답 중 뽑아낸 비율\n= 3 ÷ 4\n\n낮으면 놓친 사실이 많음", color: indigo }
+      - { icon: "🎯", title: 정밀도 0.75, desc: "*뽑은 것 중 맞은 비율*\n= 3 ÷ 4\n\n*낮으면 환각이 많음*", color: violet }
+      - { icon: "🧺", title: 재현율 0.75, desc: "*정답 중 뽑아낸 비율*\n= 3 ÷ 4\n\n낮으면 놓친 사실이 많음", color: indigo }
       - { icon: "⚖️", title: F1 0.75, desc: "정밀도와 재현율의\n조화 평균\n\n하나로 비교할 때 사용", color: emerald }
 
   - file: p07-2-privacy.png
     kicker: 08-2 · 개인정보 항목 온톨로지
     layout: stack
     title: 개인정보 항목을 *위험도별로* 분류
-    subtitle: 온톨로지로 항목을 분류해 두면 가명처리 방법을 자동으로 추천할 수 있습니다
+    subtitle: 온톨로지로 항목을 분류해 두면 *가명처리 방법을 자동으로* 추천할 수 있습니다
     layers:
-      - { icon: "🪪", title: 식별자, desc: "이름 · 주민등록번호 · 휴대폰 번호 → 삭제 또는 대체", color: red }
-      - { icon: "🧩", title: 준식별자, desc: "생년월일 · 우편번호 · 직업 → 범주화 · 라운딩", color: amber }
+      - { icon: "🪪", title: 식별자, desc: "이름 · 주민등록번호 · 휴대폰 번호 → *삭제 또는 대체*", color: red }
+      - { icon: "🧩", title: 준식별자, desc: "생년월일 · 우편번호 · 직업 → *범주화 · 라운딩*", color: amber }
       - { icon: "🩺", title: 민감정보, desc: "건강 · 질병 정보 → 추가 보호조치, 필요 시 삭제", color: violet }
       - { icon: "📊", title: 일반 속성, desc: "구매액 · 방문 횟수 → 분석용으로 유지 (이상치 점검)", color: emerald }
 
@@ -256,7 +256,7 @@ diagrams:
     kicker: 08-3 · 사내 지식 온톨로지
     layout: triple
     title: 사내 질문에 답하는 *지식그래프*
-    subtitle: "질문: 결제 시스템 장애가 나면 누구에게 연락해야 하나?"
+    subtitle: "질문: 결제 시스템 장애가 나면 *누구에게 연락해야 하나?*"
     rows:
       - { s: { label: 결제 시스템, type: 시스템, color: violet }, p: 담당 팀, o: { label: 플랫폼팀, type: 팀, color: indigo } }
       - { s: { label: 플랫폼팀, type: 팀, color: indigo }, p: 당직자, o: { label: 박지훈, type: 직원, color: pink } }
@@ -268,10 +268,10 @@ diagrams:
     kicker: CHAPTER 06 · RAG와 LLM 시스템 설계
     layout: flow
     title: 지식 기반 LLM 시스템의 *질문 처리 흐름*
-    subtitle: 질문 유형에 따라 문서·그래프를 골라 찾고, 근거로 답하고, 검증합니다
+    subtitle: '*질문 유형에 따라* 문서·그래프를 골라 찾고, 근거로 답하고, 검증합니다'
     steps:
-      - { icon: "❓", title: 질문, desc: "사용자 질문\n+ 권한 확인", color: indigo }
-      - { icon: "🧭", title: 라우터, desc: "질문 유형 판단\n(작은 모델)", color: violet }
+      - { icon: "❓", title: 질문, desc: "사용자 질문\n+ *권한 확인*", color: indigo }
+      - { icon: "🧭", title: 라우터, desc: "질문 유형 판단\n(*작은 모델*)", color: violet }
       - { icon: "🔎", title: 검색, desc: "문서(벡터)\n+ 그래프(관계)", color: pink }
       - { icon: "💬", title: 답변 생성, desc: "근거만 사용해\n인용하며 답변", color: cyan }
       - { icon: "✅", title: 검증, desc: "인용 확인·규칙 검사\n→ 실패 시 재시도", color: emerald }
@@ -284,18 +284,18 @@ diagrams:
     title: RAG의 *세 가지 방식*
     subtitle: 무엇을 근거로 찾느냐에 따라 강점이 다릅니다
     cards:
-      - { icon: "📄", title: 벡터 RAG, desc: "질문과 '뜻이 비슷한'\n문서 조각을 찾음\n\n강점: 설명·서술형 질문\n약점: 여러 단계 관계", color: indigo }
-      - { icon: "🕸️", title: GraphRAG, desc: "개체에서 '관계를 따라'\n사실을 모음\n\n강점: 관계·집계 질문\n약점: 그래프에 없는 내용", color: violet }
+      - { icon: "📄", title: 벡터 RAG, desc: "질문과 *'뜻이 비슷한'*\n문서 조각을 찾음\n\n강점: 설명·서술형 질문\n약점: 여러 단계 관계", color: indigo }
+      - { icon: "🕸️", title: GraphRAG, desc: "개체에서 *'관계를 따라'*\n사실을 모음\n\n강점: 관계·집계 질문\n약점: 그래프에 없는 내용", color: violet }
       - { icon: "🔀", title: 하이브리드, desc: "문서 + 그래프를\n함께 근거로 제공\n\n강점: 복합 질문\n약점: 설계가 복잡", color: pink }
 
   - file: p06-2-evolution.png
     kicker: 06-2 · 앞으로의 LLM 활용
     layout: flow
     title: LLM 활용의 *4단계 발전*
-    subtitle: 대부분의 조직은 1~2단계에 있고, 3~4단계로 가려면 구조화된 지식이 필요합니다
+    subtitle: 대부분의 조직은 *1~2단계*에 있고, 3~4단계로 가려면 구조화된 지식이 필요합니다
     steps:
       - { icon: "💬", title: 1. 대화형 도우미, desc: "개인이 질문하고\n답을 받아 씀", color: slate }
-      - { icon: "📚", title: 2. 문서 RAG, desc: "사내 문서를\n근거로 답변", color: indigo }
+      - { icon: "📚", title: 2. 문서 RAG, desc: "사내 문서를\n*근거로 답변*", color: indigo }
       - { icon: "🕸️", title: 3. 지식 기반 RAG, desc: "온톨로지·그래프로\n관계까지 답변", color: violet }
       - { icon: "🤖", title: 4. 지식 기반 에이전트, desc: "지식을 근거로\n스스로 업무 수행", color: pink }
 
@@ -305,8 +305,8 @@ diagrams:
     columns: 3
     title: 왜 *지금* 온톨로지인가
     cards:
-      - { icon: "🎯", title: 정확성, desc: "확인된 사실을 근거로\n환각을 줄임", color: violet }
-      - { icon: "🔍", title: 설명 가능성, desc: "어떤 사실로 답했는지\n보여 줄 수 있음", color: indigo }
+      - { icon: "🎯", title: 정확성, desc: "확인된 사실을 근거로\n*환각을 줄임*", color: violet }
+      - { icon: "🔍", title: 설명 가능성, desc: "어떤 사실로 답했는지\n*보여 줄 수 있음*", color: indigo }
       - { icon: "🤝", title: 공통 언어, desc: "여러 AI·시스템이\n같은 용어로 소통", color: pink }
       - { icon: "🔁", title: 모델 교체 대비, desc: "모델이 바뀌어도\n지식 자산은 그대로", color: cyan }
       - { icon: "🛡️", title: 거버넌스, desc: "누가·무엇을·왜\n기록하고 통제", color: emerald }
@@ -316,10 +316,10 @@ diagrams:
     kicker: 06-4 · 시스템 설계
     layout: stack
     title: 지식 기반 LLM 시스템 *6계층 구조*
-    subtitle: 위에서 아래로 갈수록 오래 쓰는 자산, 위로 갈수록 자주 바뀌는 부분입니다
+    subtitle: 위에서 아래로 갈수록 *오래 쓰는 자산*, 위로 갈수록 자주 바뀌는 부분입니다
     layers:
       - { icon: "🖥️", title: 6. 응용, desc: "챗봇 · 에이전트 · 보고서 생성 · 업무 시스템 연동", color: pink }
-      - { icon: "🧠", title: 5. LLM 오케스트레이션, desc: "라우터 · 프롬프트 · 역할별 모델 · 도구 호출 (MCP)", color: violet }
+      - { icon: "🧠", title: 5. LLM 오케스트레이션, desc: "라우터 · 프롬프트 · *역할별 모델* · 도구 호출 (MCP)", color: violet }
       - { icon: "🔎", title: 4. 검색·추론, desc: "벡터 검색 · SPARQL/Cypher · 규칙 추론 · 순위 결정", color: indigo }
       - { icon: "🗂️", title: 3. 지식, desc: "온톨로지 · 지식그래프 · 벡터 인덱스 · 용어집(SKOS)", color: cyan }
       - { icon: "🏭", title: 2. 수집·추출, desc: "문서 수집 · LLM 추출 · SHACL 검증 · 사람 검토", color: emerald }
@@ -331,9 +331,9 @@ diagrams:
     layout: cards
     columns: 3
     title: 모델 하나가 아니라 *역할별 팀*으로
-    subtitle: 일의 성격에 맞는 모델을 배치하면 정확도·속도·비용을 함께 잡을 수 있습니다
+    subtitle: 일의 성격에 맞는 모델을 배치하면 *정확도·속도·비용*을 함께 잡을 수 있습니다
     cards:
-      - { icon: "🧭", title: 라우터, desc: "질문 분류·경로 선택\n→ 작고 빠른 모델", color: slate }
+      - { icon: "🧭", title: 라우터, desc: "질문 분류·경로 선택\n→ *작고 빠른 모델*", color: slate }
       - { icon: "🧲", title: 임베딩, desc: "문서를 벡터로 변환\n→ 임베딩 전용 모델", color: cyan }
       - { icon: "⛏️", title: 추출기, desc: "문서 → 트리플\n→ 구조화 출력이 강한 모델", color: indigo }
       - { icon: "🧮", title: 질의 생성기, desc: "자연어 → SPARQL\n→ 코드에 강한 모델", color: violet }
@@ -346,8 +346,8 @@ diagrams:
     columns: 3
     title: 지식 시스템 *설계 원칙 6가지*
     cards:
-      - { icon: "❓", title: 질문에서 시작, desc: "답해야 할 질문 목록이\n설계의 출발점", color: indigo }
-      - { icon: "📜", title: 온톨로지는 계약, desc: "추출·검색·답변이\n같은 정의를 따름", color: violet }
+      - { icon: "❓", title: 질문에서 시작, desc: "답해야 할 질문 목록이\n*설계의 출발점*", color: indigo }
+      - { icon: "📜", title: 온톨로지는 계약, desc: "추출·검색·답변이\n*같은 정의를 따름*", color: violet }
       - { icon: "📎", title: 근거 우선, desc: "근거 없는 답은\n'근거 없음'으로", color: pink }
       - { icon: "🔌", title: 교체 가능하게, desc: "모델·저장소를\n부품처럼 바꿀 수 있게", color: cyan }
       - { icon: "🧑‍🔬", title: 사람 검토 고리, desc: "새 지식은 검토 후 반영\n기록은 남김", color: amber }
@@ -360,7 +360,7 @@ diagrams:
     height: 500
     arrows: true
     title: 지식 그래프는 *관계*를 저장합니다
-    subtitle: 점(개체)과 이름 붙은 선(관계) — 표에 흩어진 사실이 한 그림으로 이어집니다 (가상 예시)
+    subtitle: 점(개체)과 *이름 붙은 선(관계)* — 표에 흩어진 사실이 한 그림으로 이어집니다 (가상 예시)
     groups:
       회사: violet
       사람: pink
@@ -424,7 +424,7 @@ diagrams:
     height: 480
     arrows: true
     title: W3C 표준은 *서로 이렇게* 연결됩니다
-    subtitle: RDF가 바탕, 그 위에 어휘·추론(RDFS·OWL), 분류체계(SKOS), 검증(SHACL), 질의(SPARQL)
+    subtitle: '*RDF가 바탕*, 그 위에 어휘·추론(RDFS·OWL), 분류체계(SKOS), 검증(SHACL), 질의(SPARQL)'
     groups:
       데이터 모델: violet
       어휘·추론: pink
@@ -483,11 +483,11 @@ diagrams:
     kicker: CHAPTER 02 · 표준
     layout: timeline
     title: 시맨틱 웹 표준 *권고* 연표
-    subtitle: W3C 권고안(Recommendation) 발행 연월
+    subtitle: '*W3C 권고안(Recommendation)* 발행 연월'
     events:
     - date: '2004.2'
       title: RDF·OWL
-      desc: 첫 권고안
+      desc: '*첫 권고안*'
       color: violet
     - date: '2008.1'
       title: SPARQL
@@ -573,7 +573,7 @@ diagrams:
     - - 하이브리드
       - 관계 경로
       - 2
-    note: 관계를 따라가야 하는 질문일수록 그래프(온톨로지)의 몫이 커집니다
+    note: '*관계를 따라가야 하는 질문일수록* 그래프(온톨로지)의 몫이 커집니다'
   - file: p06-rag-radar.png
     kicker: CHAPTER 06 · RAG 시스템
     layout: chart
@@ -581,7 +581,7 @@ diagrams:
     height: 460
     max: 5
     title: RAG 방식별 *특성 비교*
-    subtitle: 5점에 가까울수록 유리 (이 책의 설명용 평가)
+    subtitle: 5점에 가까울수록 유리 (이 책의 *설명용 평가*)
     indicators:
     - 구축 쉬움
     - 관계 질문
@@ -620,7 +620,7 @@ diagrams:
     kind: bar
     height: 420
     title: 예제 GraphRAG의 *평가 결과 읽기*
-    subtitle: 같은 질문 10개를 세 방식으로 답하게 했을 때 정답 수 (설명용 가상 수치)
+    subtitle: '*같은 질문 10개*를 세 방식으로 답하게 했을 때 정답 수 (설명용 가상 수치)'
     categories:
     - 단순 사실
     - 2단계 관계
@@ -668,14 +668,14 @@ diagrams:
       - who: 🤖
         side: right
         text: 네! 자바섬의 화산, 자바 커피 원두, 자바 프로그래밍 문법을 정리했어요.
-      caption: LLM은 단어만 보고 뜻을 짐작합니다
+      caption: LLM은 *단어만 보고 뜻을 짐작*합니다
     - color: red
       sfx: 으악!
       scene: 🏝️ ☕ 💻
       bubbles:
       - who: 🙋
         side: left
-        text: 아니, 우리 개발팀 자료라고!
+        text: 아니, *우리 개발팀 자료라고!*
       - who: 🤖
         side: right
         text: 맥락이 부족해서 세 가지 뜻을 다 섞었어요…
@@ -747,7 +747,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: '"자바 개발자 채용 공고 찾아 줘" 했더니 인도네시아 섬 관광 정보가…'
+        text: '"자바 개발자 채용 공고 찾아 줘" 했더니 *인도네시아 섬 관광 정보*가…'
       - who: 🤖
         side: right
         text: 자바섬은 커피로 유명합니다! ☕
@@ -757,7 +757,7 @@ diagrams:
       bubbles:
       - who: 🦊
         side: left
-        text: '"자바는 프로그래밍 언어다"처럼 개념과 관계를 정의한 게 온톨로지야.'
+        text: '"자바는 프로그래밍 언어다"처럼 *개념과 관계를 정의한 게* 온톨로지야.'
       - who: 🐣
         side: right
         text: RDF·OWL·SKOS가 그걸 적는 표준이군요!
@@ -799,7 +799,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 명절에 처음 뵌 분이 아빠의 사촌 형님이래요. 뭐라고 불러야 하죠?
+        text: 명절에 처음 뵌 분이 *아빠의 사촌 형님*이래요. 뭐라고 불러야 하죠?
       - who: 🤖
         side: right
         text: 음… 삼촌? 큰아버지? 아저씨?
@@ -809,7 +809,7 @@ diagrams:
       bubbles:
       - who: 🦊
         side: left
-        text: '"아빠 ─사촌→ 그분"처럼 관계를 적어 보면 답이 나와.'
+        text: '"아빠 ─사촌→ 그분"처럼 *관계를 적어 보면* 답이 나와.'
       - who: 🐣
         side: right
         text: 주어-관계-목적어! 그게 트리플이죠?
@@ -880,7 +880,7 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 회사에 있는 개념을 다 넣었어요! 클래스가 200개예요!
+        text: 회사에 있는 개념을 다 넣었어요! *클래스가 200개예요!*
       - who: 🦊
         side: right
         text: 그래서 이 그래프로 어떤 질문에 답할 수 있어?
@@ -890,7 +890,7 @@ diagrams:
       bubbles:
       - who: 🦊
         side: left
-        text: 답해야 할 질문부터 적어 봐. "A전자에 직접 공급하는 회사는?" 같은 거.
+        text: '*답해야 할 질문부터* 적어 봐. "A전자에 직접 공급하는 회사는?" 같은 거.'
       - who: 🐣
         side: right
         text: 질문 속 명사는 클래스, 동사는 관계 후보!
@@ -964,14 +964,14 @@ diagrams:
         text: 공급망 근거 11개를 줬는데, AI가 "F모터스도 A전자에 공급합니다"래요.
       - who: 🦊
         side: right
-        text: 근거에 F모터스가 있었어?
+        text: '*근거에 F모터스가 있었어?*'
       caption: 근거를 줘도 덧붙일 수 있다
     - color: indigo
       scene: 🔢 📎 📝
       bubbles:
       - who: 🦊
         side: left
-        text: 근거에 번호를 붙이고, 문장마다 [1]처럼 인용하게 해. 없으면 "근거 없음"이라고 쓰게 하고.
+        text: 근거에 번호를 붙이고, 문장마다 *[1]처럼 인용*하게 해. 없으면 "근거 없음"이라고 쓰게 하고.
       - who: 🤖
         side: right
         text: B소재가 A전자에 공급합니다 [4]. F모터스는 근거 없음.
@@ -1018,7 +1018,7 @@ diagrams:
         text: '지식그래프가 커지니까 뭔가 이상한 사실이 섞인 것 같은데, 다 볼 수가 없어요.'
       - who: 🦊
         side: right
-        text: '자주 생기는 모순 유형을 검사 질의로 만들어 두자.'
+        text: '자주 생기는 모순 유형을 *검사 질의로 만들어 두자*.'
       caption: 모순이 조금씩 섞여 든다
     - color: indigo
       scene: 🏭 🧑 ❓
@@ -1026,7 +1026,7 @@ diagrams:
       bubbles:
       - who: 🦊
         side: left
-        text: 'D화학이 회사인데 "근무한다"의 주어로 쓰였어. 근무는 사람이 하는 거잖아.'
+        text: 'D화학이 회사인데 "근무한다"의 주어로 쓰였어. *근무는 사람이 하*는 거잖아.'
       - who: 🐣
         side: right
         text: 'LLM이 "D화학 출신 임원"을 잘못 읽었나 봐요!'
@@ -1100,7 +1100,7 @@ diagrams:
         text: '배터리 산업 보고서 200쪽에서 핵심 개념을 다 골라야 해요. 형광펜이 몇 개 필요할까요…'
       - who: 🦊
         side: right
-        text: 'LLM한테 개념 후보를 먼저 뽑게 해. 대신 근거 문장을 꼭 같이 받아.'
+        text: 'LLM한테 *개념 후보를 먼저 뽑게* 해. 대신 *근거 문장을 꼭 같이* 받아.'
       caption: 200쪽 산업 보고서
     - color: indigo
       scene: 🤖 📋 🔖
@@ -1182,14 +1182,14 @@ diagrams:
         text: '뉴스 10개에서 기업 관계를 뽑았는데 "납품", "공급 계약", "제공함"… 이름이 다 달라요.'
       - who: 🦊
         side: right
-        text: '자유롭게 쓰라고 하면 그렇지. 양식을 줘 봐.'
+        text: '자유롭게 쓰라고 하면 그렇지. *양식을 줘 봐*.'
       caption: 스키마 없이 뽑으면
     - color: indigo
       scene: 📋 🏷️ 🧩
       bubbles:
       - who: 🦊
         side: left
-        text: '온톨로지에서 개체 유형과 관계 목록을 읽어서 프롬프트에 자동으로 넣는 거야.'
+        text: '온톨로지에서 개체 유형과 *관계 목록*을 읽어서 프롬프트에 자동으로 넣는 거야.'
       - who: 🐣
         side: right
         text: '목록에 없는 관계는 만들지 말라고 하고요!'
@@ -1234,14 +1234,14 @@ diagrams:
         text: 'LLM이 뽑은 트리플이 얼마나 맞는지 어떻게 알아요?'
       - who: 🦊
         side: right
-        text: '사람이 만든 정답 세트와 비교해. 받아쓰기 시험 채점처럼.'
+        text: '사람이 만든 *정답 세트와 비교*해. 받아쓰기 시험 채점처럼.'
       caption: 정답지가 있어야 채점
     - color: amber
       scene: ✅ ❌ 🎯
       bubbles:
       - who: 🤖
         side: left
-        text: '4개를 적었고 그중 3개가 정답이에요. 정밀도 0.75!'
+        text: '4개를 적었고 그중 3개가 정답이에요. *정밀도 0.75!*'
       - who: 🦊
         side: right
         text: '틀린 1개(B소재 → F모터스)는 환각이야.'
@@ -1312,10 +1312,10 @@ diagrams:
       bubbles:
       - who: 🐣
         side: left
-        text: 'LLM이 뽑은 데이터를 그대로 넣었더니, 챗봇이 이상한 답을 해요.'
+        text: 'LLM이 뽑은 데이터를 *그대로 넣었더니*, 챗봇이 이상한 답을 해요.'
       - who: 🦊
         side: right
-        text: '지식그래프가 틀리면 그걸 근거로 한 답도 틀려. 입구에 검문소를 세우자.'
+        text: '지식그래프가 틀리면 그걸 근거로 한 답도 틀려. *입구에 검문소*를 세우자.'
       caption: 잘못된 데이터가 들어오면
     - color: indigo
       scene: 📋 🔢 🏷️
@@ -1397,14 +1397,14 @@ diagrams:
         text: '회사 지식을 다 넣는 거대한 온톨로지부터 만들었는데, 아무도 안 써요…'
       - who: 🦊
         side: right
-        text: '누가 어떤 질문을 할지부터 정했어야 해. 원칙 1, 질문에서 시작.'
+        text: '누가 어떤 질문을 할지부터 정했어야 해. 원칙 1, *질문에서 시작*.'
       caption: 질문 없이 짓기 시작하면
     - color: indigo
       scene: 📐 🤝 📋
       bubbles:
       - who: 🦊
         side: left
-        text: '추출·검색·답변·검증이 모두 같은 정의를 따르게 해. 계약서처럼.'
+        text: '추출·검색·답변·검증이 모두 *같은 정의를 따르게* 해. 계약서처럼.'
       - who: 🐣
         side: right
         text: '단계마다 용어가 다르면 오류가 나는 거군요.'
@@ -1440,7 +1440,7 @@ diagrams:
     height: 520
     arrows: true
     title: 모나리자로 보는 *지식그래프*
-    subtitle: 그림 한 점에서 출발해 화가·박물관·도시·나라까지 관계로 이어집니다 (공개된 사실로 다시 그린 예시)
+    subtitle: 그림 한 점에서 출발해 *화가·박물관·도시·나라*까지 관계로 이어집니다 (공개된 사실로 다시 그린 예시)
     groups:
       작품: amber
       사람: pink
@@ -1476,10 +1476,28 @@ diagrams:
     start_label: 질문
     goal_label: 정답!
     title: '"모나리자를 그린 화가가 태어난 *나라*는?"'
-    subtitle: 관계 세 개를 차례로 따라가면 답이 나옵니다 — LLM이 GraphRAG로 근거를 찾는 방식과 같습니다 (05-2)
+    subtitle: '*관계 세 개*를 차례로 따라가면 답이 나옵니다 — LLM이 GraphRAG로 근거를 찾는 방식과 같습니다 (05-2)'
     stages:
-    - { icon: "🖼️", title: 모나리자, desc: "질문 속 개체에서\n출발", color: amber }
+    - { icon: "🖼️", title: 모나리자, desc: "*질문 속 개체*에서\n출발", color: amber }
     - { icon: "🎨", title: 레오나르도 다빈치, desc: "← 그렸다\n(누가 그렸나?)", color: pink }
     - { icon: "🏘️", title: 빈치, desc: "→ 태어난 곳\n(어디서 태어났나?)", color: teal }
     - { icon: "🇮🇹", title: 이탈리아, desc: "→ 속한 나라\n(어느 나라인가?)", color: indigo }
     note: 단어만 비슷한 문서를 찾는 대신, 관계를 따라가 근거(트리플 3개)와 함께 답합니다
+
+  - file: p07-1-formula-f1.png
+    kicker: 07-1 · 평가 지표
+    layout: formula
+    title: '공식 카드: 정밀도와 재현율을 *하나로*'
+    subtitle: F1 점수 (code/09_evaluate.py 실행 결과)
+    say: '정밀도와 재현율의 *조화평균*입니다. 둘 중 하나라도 낮으면 F1도 낮아집니다.'
+    formula: 'F_1 = \frac{2 \cdot P \cdot R}{P + R}'
+    labels:
+      - {sym: 'P', name: '정밀도 = 맞힌 수 ÷ 추출 수', color: violet}
+      - {sym: 'R', name: '재현율 = 맞힌 수 ÷ 정답 수', color: cyan}
+    numbers: ['P = \frac{3}{4}, R = \frac{3}{4}', '\frac{2 \cdot 0.75 \cdot 0.75}{1.5} = 0.75']
+    result: '맞힌 3개, 추출 4개, 정답 4개 → *F1 0.75*'
+    code: {line: 'f1 = 2 * precision * recall / (precision + recall)', path: 'code/09_evaluate.py'}
+    bubbles:
+      - {who: 🐣, side: left, text: '그냥 정밀도와 재현율을 더해서 2로 나누면 안 돼요?'}
+      - {who: 🦉, side: right, text: '그러면 한쪽이 0이어도 점수가 남아. 조화평균은 *약한 쪽*에 끌려가.'}
+    note: 정밀도 1.0·재현율 0.1이면 단순 평균은 0.55지만 F1은 약 0.18입니다
