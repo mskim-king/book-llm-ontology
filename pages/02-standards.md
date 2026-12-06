@@ -6,6 +6,8 @@ RDF·RDFS·OWL·SKOS·SHACL 등 온톨로지를 표현하는 표준을 실습합
 
 ![시맨틱 웹 표준 권고 연표](../assets/p02-standards-timeline.png)
 
+![온톨로지를 적는 W3C 표준 다섯 가지 — 채팅](../assets/ch02-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

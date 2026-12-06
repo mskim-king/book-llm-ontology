@@ -2,6 +2,8 @@
 
 ![GraphRAG 동작 방식](../assets/ch05-graphrag.png)
 
+![지식그래프로 LLM을 더 정확하게 — 만화](../assets/ch05-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

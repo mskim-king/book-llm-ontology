@@ -2,6 +2,8 @@
 
 ![지식을 주어–관계–목적어로](../assets/ch01-triple.png)
 
+![온톨로지는 뜻을 고정해 주는 지도 — 만화](../assets/ch01-comic-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]
