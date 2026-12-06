@@ -1501,3 +1501,413 @@ diagrams:
       - {who: 🐣, side: left, text: '그냥 정밀도와 재현율을 더해서 2로 나누면 안 돼요?'}
       - {who: 🦉, side: right, text: '그러면 한쪽이 0이어도 점수가 남아. 조화평균은 *약한 쪽*에 끌려가.'}
     note: 정밀도 1.0·재현율 0.1이면 단순 평균은 0.55지만 F1은 약 0.18입니다
+
+  # ---------- 만화형 그림 보강 (I2 16개 페이지) ----------
+  - file: p01-2-comic-elements.png
+    kicker: 01-2 · 온톨로지의 구성 요소
+    layout: comic
+    columns: 2
+    title: 온톨로지 재료는 *딱 네 가지* — 4컷
+    subtitle: 작은 회사 온톨로지를 처음 만들어 보는 장면 (가상의 이야기)
+    panels:
+    - color: violet
+      scene: 🗂️ 👤 🏢
+      bubbles:
+      - {who: 🐰, side: left, text: '온톨로지는 뭐부터 정해요?'}
+      - {who: 🐻, side: right, text: '먼저 *클래스*. 사람, 회사처럼 개념의 종류야.'}
+      caption: 클래스 · 개념의 종류
+    - color: indigo
+      scene: 🙋 🏭 📌
+      bubbles:
+      - {who: 🐰, side: left, text: '김철수, A전자는요?'}
+      - {who: 🐻, side: right, text: '그건 *인스턴스*. 클래스에 속한 실제 대상이야.'}
+      caption: 인스턴스 · 실제 대상
+    - color: teal
+      scene: 🔗 📅 🏷️
+      bubbles:
+      - {who: 🐰, side: left, text: '"김철수가 A전자에 근무한다"는요?'}
+      - {who: 🐻, side: right, text: '*속성*이야. 대상의 특징이나 대상 사이의 관계를 적어.'}
+      caption: 속성 · 특징과 관계
+    - color: emerald
+      sfx: 규칙!
+      scene: 📏 🔒 ✅
+      bubbles:
+      - {who: 🐰, side: left, text: '생년월일이 두 개 들어가면 어떡해요?'}
+      - {who: 🐻, side: right, text: '그래서 *제약·규칙*을 둬. "사람은 생년월일을 하나만 가진다"처럼.'}
+      caption: 제약·규칙 · 지켜야 할 조건
+    note: 네 가지 재료만 알면 어떤 온톨로지를 봐도 구조를 읽을 수 있습니다
+
+  - file: p02-1-chat-rdf.png
+    kicker: 02-1 · RDF와 트리플
+    layout: chat
+    title: 지식을 *세 칸*으로 적는 법
+    subtitle: RDF를 처음 배우는 주니어의 질문 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: 'RDF가 뭐예요? 이름부터 어려워요.'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '모든 지식을 *주어–관계–목적어* 세 칸(트리플)으로 적는 W3C 표준 문법이야.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '"B소재가 A전자에 공급한다"면 세 칸이 딱 나오네요.'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '맞아. 다만 이름은 겹치지 않게 *IRI*(웹 주소 형태)로 쓰고, 값은 리터럴로 써.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: 'IRI는 너무 길던데요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '그래서 접두어를 정해 줄여 쓰는 *Turtle* 표기를 주로 써.'}
+    note: 트리플 하나는 사실 하나 — 사실이 모이면 지식그래프가 됩니다
+
+  - file: p02-2-comic-inference.png
+    kicker: 02-2 · RDFS와 OWL
+    layout: comic
+    columns: 2
+    title: 적지 않은 사실을 *규칙이 찾아 준다* — 4컷
+    subtitle: 데이터에 없는 답이 나오는 이유 (가상의 이야기)
+    panels:
+    - color: violet
+      scene: 🙋 ❓ 📋
+      bubbles:
+      - {who: 🐰, side: left, text: '김민준은 직원이라고만 적었는데, 사람 목록에도 나와요!'}
+      - {who: 🐻, side: right, text: '"*직원은 사람의 한 종류*"라는 규칙이 있어서 그래.'}
+      caption: RDFS · subClassOf
+    - color: indigo
+      scene: 🏢 ↔️ 🏢
+      bubbles:
+      - {who: 🐰, side: left, text: 'A전자가 C전자와 경쟁한다고만 적었는데요?'}
+      - {who: 🐻, side: right, text: '경쟁 관계를 *대칭*으로 정해 두면 반대 방향도 알 수 있어.'}
+      caption: OWL · 대칭 관계
+    - color: emerald
+      sfx: 발견!
+      scene: ➕ 📏 💡
+      bubbles:
+      - {who: 🐰, side: left, text: '일일이 안 적어도 되는 거네요.'}
+      - {who: 🐻, side: right, text: '*적힌 사실 + 규칙 = 새로운 사실*. 그게 추론이야.'}
+      caption: 추론 · 숨은 사실 찾기
+    - color: red
+      scene: ⚠️ 🔍 📐
+      bubbles:
+      - {who: 🐰, side: left, text: 'domain을 정하면 잘못된 데이터가 막히죠?'}
+      - {who: 🐻, side: right, text: '아니. domain·range는 *검사가 아니라 추론*이야. 검사는 SHACL로 해.'}
+      caption: 주의 · 검사와 추론은 다름
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p03-2-chat-sparql.png
+    kicker: 03-2 · SPARQL
+    layout: chat
+    title: 표 대신 *패턴*으로 묻는 질의
+    subtitle: SQL에 익숙한 주니어가 SPARQL을 만나는 장면 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: 'SPARQL이 SQL이랑 비슷해 보이는데, 뭐가 달라요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '표를 조회하는 게 아니라 *?변수가 들어간 트리플 패턴*을 그래프에 맞춰 봐.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '조건이나 정렬도 돼요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '응. FILTER, GROUP BY, ORDER BY 다 있어. SQL처럼 다듬을 수 있어.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '"A전자 공급망을 끝까지 따라가 줘"는요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '*속성 경로*(+, *)로 여러 단계를 한 줄에 따라가. 그게 그래프 질의의 가장 큰 장점이야.'}
+    note: 예제 질의와 결과는 페이지의 실행 결과를 확인하세요
+
+  - file: p03-3-comic-cypher.png
+    kicker: 03-3 · Cypher
+    layout: comic
+    columns: 2
+    title: 질의를 *그림 그리듯* 적는다 — 4컷
+    subtitle: 그래프DB 질의 언어 Cypher를 처음 보는 장면 (가상의 이야기)
+    panels:
+    - color: violet
+      scene: ⭕ ➡️ ⭕
+      bubbles:
+      - {who: 🐰, side: left, text: '이 괄호랑 화살표는 뭐예요?'}
+      - {who: 🐻, side: right, text: '노드는 ( ), 관계는 -[ ]->. *패턴을 그림처럼* 적는 거야.'}
+      caption: 문법 · 노드와 관계
+    - color: indigo
+      scene: 🏭 🚚 🏢
+      bubbles:
+      - {who: 🐰, side: left, text: '"B소재가 A전자에 공급한다"를 적어 볼게요.'}
+      - {who: 🐻, side: right, text: '(b)-[:SUPPLIES_TO]->(a). 눈으로 봐도 *방향이 보이지*?'}
+      caption: 예시 · 공급 관계
+    - color: teal
+      scene: 🏷️ 📅 🔗
+      bubbles:
+      - {who: 🐰, side: left, text: '공급 시작 연도도 넣고 싶어요.'}
+      - {who: 🐻, side: right, text: 'Cypher는 노드와 *관계 모두에 속성*을 붙일 수 있어.'}
+      caption: 장점 · 관계에도 속성
+    - color: emerald
+      sfx: 표준!
+      scene: 🌐 📘 ✅
+      bubbles:
+      - {who: 🐰, side: left, text: '회사마다 문법이 다르면 어떡해요?'}
+      - {who: 🐻, side: right, text: 'Cypher를 바탕으로 한 국제 표준 *GQL*(ISO/IEC 39075)도 나왔어.'}
+      caption: 표준 · GQL
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p04-2-comic-extract.png
+    kicker: 04-2 · 관계 추출과 검증
+    layout: comic
+    columns: 2
+    title: LLM이 뽑은 사실, *세 번 검사*하고 넣기 — 4컷
+    subtitle: 뉴스 기사로 지식그래프를 채우는 장면 (가상의 이야기)
+    panels:
+    - color: violet
+      scene: 📰 🤖 🔗
+      bubbles:
+      - {who: 🐰, side: left, text: '기사에서 공급 관계를 LLM으로 뽑으면 되죠?'}
+      - {who: 🐻, side: right, text: '응. 대신 *JSON 형식*으로, 사실마다 *근거 문장*과 함께 받아.'}
+      caption: 1단계 · 근거와 함께 추출
+    - color: red
+      sfx: 어라?
+      scene: 🧩 ❓ ⚠️
+      bubbles:
+      - {who: 🐰, side: left, text: '"본사를 두고 있다"는 관계가 새로 생겼어요.'}
+      - {who: 🐻, side: right, text: '*허용 목록에 없는 관계*야. 그리고 원문에 없는 근거도 섞여 있네.'}
+      caption: 문제 · 없는 관계와 지어낸 근거
+    - color: teal
+      scene: ✅ ✅ ✅
+      bubbles:
+      - {who: 🐰, side: left, text: '어떻게 걸러요?'}
+      - {who: 🐻, side: right, text: '코드로 *허용 관계·근거 일치·알려진 개체* 세 가지를 자동 검사해.'}
+      caption: 2단계 · 자동 검사 3가지
+    - color: emerald
+      scene: 📥 🧑‍⚖️ 📋
+      bubbles:
+      - {who: 🐰, side: left, text: '통과 못 한 건 버려요?'}
+      - {who: 🐻, side: right, text: '통과한 것만 자동 반영하고, 나머지는 *사람 검토*로 보내.'}
+      caption: 3단계 · 반영 또는 사람 검토
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p04-4-chat-review.png
+    kicker: 04-4 · 사람 검토와 품질 관리
+    layout: chat
+    title: 사람은 *꼭 볼 것만* 봅니다
+    subtitle: 검토할 추출 결과가 너무 많은 주니어 (가상의 대화)
+    chat_title: 💬 지식그래프 운영 단톡방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: 'LLM이 뽑은 사실이 2천 건이에요. 다 봐야 하나요? 😵'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '아니. 자동 검사로 거른 뒤 *새 개체·새 관계·환각 의심·낮은 확신* 네 가지만 사람이 봐.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '검토 화면엔 뭘 띄워요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '*원문, 추출 결과, 검사 결과*를 한 줄에. 그래야 빨리 판단해.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '승인하면 끝인가요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '누가·언제·왜 승인했는지 *기록*을 남겨. 나중에 오류를 추적할 수 있어.'}
+    note: 품질을 결정하는 것은 프롬프트보다 검토 절차입니다
+
+  - file: p05-4-comic-agent.png
+    kicker: 05-4 · 지식그래프와 AI 에이전트
+    layout: comic
+    columns: 2
+    title: 에이전트에게 *지식그래프 도구*를 쥐여 주면 — 4컷
+    subtitle: 공급망 위험을 묻는 장면 (설명용 가상 예시)
+    panels:
+    - color: violet
+      scene: 🙋 🤖 🗺️
+      bubbles:
+      - {who: 🐰, side: left, text: 'A전자 공급망에 경쟁사와도 거래하는 곳이 있는지 봐 줘.'}
+      - {who: 🤖, side: right, text: '먼저 A전자 ID를 찾고, *공급사 조회 도구*를 쓰겠습니다.'}
+      caption: 계획 · 도구를 골라 단계별로
+    - color: indigo
+      scene: 🔎 🔎 🔎
+      bubbles:
+      - {who: 🤖, side: right, text: '공급사 B소재·D화학, 경쟁사 C전자. C전자 공급사도 *한 번 더 조회*합니다.'}
+      caption: 조회 · 여러 번 묻기
+    - color: red
+      sfx: 발견!
+      scene: 🏭 ↔️ ⚠️
+      bubbles:
+      - {who: 🤖, side: right, text: 'D화학이 *양쪽 공급망에 모두* 있습니다. 문제가 생기면 두 회사가 동시에 영향을 받습니다.'}
+      caption: 답 · 근거 있는 위험 요약
+    - color: emerald
+      scene: 🧰 🔒 ✅
+      bubbles:
+      - {who: 🐰, side: left, text: 'SPARQL을 마음대로 쓰게 하면 더 편하지 않아요?'}
+      - {who: 🐻, side: right, text: '*목적이 분명한 작은 도구* 여러 개가 더 안전해.'}
+      caption: 설계 · 작은 도구로 안전하게
+    note: 실제 에이전트의 도구 호출 순서는 모델과 설정에 따라 달라집니다
+
+  - file: p06-2-chat-stages.png
+    kicker: 06-2 · LLM 활용의 미래
+    layout: chat
+    title: 우리 조직은 *몇 단계*일까?
+    subtitle: 같은 질문이 단계마다 다르게 답해지는 이야기 (가상의 대화)
+    chat_title: 💬 AI 도입 TF 방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: '"D화학 공장이 2주 멈추면 우리 괜찮아?"를 챗봇에 물었는데 일반론만 나와요.'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '지금 우리는 *1단계 대화형 도우미*라 회사 사정을 몰라.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '사내 문서를 넣으면 되지 않아요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '그게 2단계 문서 RAG. 그런데 *공급망 관계*는 여러 문서에 흩어져 있어서 잇지 못해.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '그럼 3단계가 지식 기반 RAG, 4단계가 에이전트네요.'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '응. 단계가 올라갈수록 모델보다 *구조화된 지식과 검증 체계*가 결과를 좌우해.'}
+    note: 지금 할 일은 우리 단계를 확인하고 다음 단계의 준비물을 갖추는 것입니다
+
+  - file: p06-3-comic-why-now.png
+    kicker: 06-3 · 왜 지금 온톨로지인가
+    layout: comic
+    columns: 2
+    title: LLM이 똑똑해질수록 *온톨로지가 더 중요*해진다 — 4컷
+    subtitle: '"굳이 온톨로지가 필요해요?"라는 질문에 답하는 장면 (가상의 이야기)'
+    panels:
+    - color: violet
+      scene: 🤖 💬 ❓
+      bubbles:
+      - {who: 🐰, side: left, text: 'LLM이 이렇게 똑똑한데 온톨로지를 꼭 만들어야 해요?'}
+      - {who: 🐻, side: right, text: '오히려 반대야. AI가 업무 깊숙이 들어올수록 *더 중요*해져.'}
+      caption: 질문 · 굳이 필요할까?
+    - color: indigo
+      scene: ✅ 📎 🗣️
+      bubbles:
+      - {who: 🐰, side: left, text: '뭐가 좋아지는데요?'}
+      - {who: 🐻, side: right, text: '*정확한 사실, 설명 가능한 근거, 조직의 공통 언어*를 줘.'}
+      caption: 이유 · 정확성·설명·공통 언어
+    - color: teal
+      scene: 🔄 🤖 💎
+      bubbles:
+      - {who: 🐰, side: left, text: '모델은 계속 바뀌잖아요.'}
+      - {who: 🐻, side: right, text: '그래서 더 좋아. 모델을 바꿔도 지식은 남는 *오래가는 자산*이야.'}
+      caption: 자산 · 모델이 바뀌어도 남음
+    - color: emerald
+      sfx: 시작!
+      scene: 🌱 ❓ 📈
+      bubbles:
+      - {who: 🐰, side: left, text: '전사 온톨로지를 한 번에 만들까요?'}
+      - {who: 🐻, side: right, text: '아니. *가장 가치 있는 질문 하나*에서 시작해 키워 가.'}
+      caption: 방법 · 작게 시작
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p06-4-chat-architecture.png
+    kicker: 06-4 · 지식 기반 LLM 시스템 설계
+    layout: chat
+    title: 모델부터 고르지 말고 *요구사항부터*
+    subtitle: 시스템 설계를 맡은 주니어와 시니어 (가상의 대화)
+    chat_title: 💬 아키텍처 리뷰 방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: '설계 시작하려고요. 어떤 모델 쓸지부터 정할까요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '아니. *요구사항 → 계층별 설계 → 결정 기록* 순서로 가자.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '계층은 어떻게 나눠요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '데이터 원천부터 응용까지 *6계층*. 아래(데이터·지식)는 오래 쓰는 자산, 위(모델·화면)는 자주 바뀌어.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '그래서 모델은 나중에 골라도 되는 거군요.'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '맞아. 그리고 중요한 결정은 *이유와 함께 기록*해 둬.'}
+    note: 자주 바뀌는 부분과 오래가는 부분을 나누면 교체가 쉬워집니다
+
+  - file: p06-5-comic-roles.png
+    kicker: 06-5 · 역할별 모델 구성
+    layout: comic
+    columns: 2
+    title: 모델 하나가 아니라 *역할별 팀*으로 — 4컷
+    subtitle: 큰 모델 하나로 다 하려던 장면 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 🤖 💸 🐢
+      bubbles:
+      - {who: 🐰, side: left, text: '제일 큰 모델 하나로 분류·추출·답변을 다 하면 되죠?'}
+      - {who: 🐻, side: right, text: '느리고 비싸. 일마다 *필요한 능력*이 달라.'}
+      caption: 문제 · 모델 하나로 다 하기
+    - color: indigo
+      scene: 🚦 🧩 ✍️
+      bubbles:
+      - {who: 🐰, side: left, text: '어떻게 나눠요?'}
+      - {who: 🐻, side: right, text: '라우터는 *작고 빠르게*, 추출기는 구조화 출력, 답변기는 긴 문맥.'}
+      caption: 역할 · 능력에 맞게 배치
+    - color: teal
+      sfx: 점검!
+      scene: ✍️ 🔍 🧑‍⚖️
+      bubbles:
+      - {who: 🐰, side: left, text: '검증도 답변 모델이 하면 안 돼요?'}
+      - {who: 🐻, side: right, text: '*답변과 검증은 다른 모델*로. 같은 실수를 반복하기 쉽거든.'}
+      caption: 원칙 · 생성과 검증 분리
+    - color: emerald
+      scene: 🔄 🏷️ ✅
+      bubbles:
+      - {who: 🐰, side: left, text: '새 모델이 나오면요?'}
+      - {who: 🐻, side: right, text: '모델 이름이 아니라 *역할과 평가 기준*으로 설계해 두면 쉽게 바꿔 끼워.'}
+      caption: 설계 · 바꿔 끼우기
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p07-3-chat-eval.png
+    kicker: 07-3 · RAG 품질 평가
+    layout: chat
+    title: '"좋아진 것 같아요" 말고 *평가 세트*로'
+    subtitle: GraphRAG 도입 효과를 보고해야 하는 주니어 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: 'GraphRAG 붙였더니 답이 좋아진 것 같아요!'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '"같아요"로는 보고 못 해. 실제 사용자 질문으로 *평가 세트 30~100개*를 만들자.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '어떤 질문을 넣어요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '단순 사실, 여러 단계 관계, 집계, 설명형, 그리고 *근거 없는 질문*까지 고르게.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '채점은요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '*정답 여부·인용 정확성·근거 없음 처리* 세 가지로. 일반 RAG와 같은 세트로 비교해야 해.'}
+    note: 같은 질문 세트로 비교해야 효과를 알 수 있습니다
+
+  - file: p08-2-comic-privacy.png
+    kicker: 08-2 · 개인정보 항목 온톨로지
+    layout: comic
+    columns: 2
+    title: 컬럼 이름만 보고 *가명처리 방법*을 추천 — 4컷
+    subtitle: 새 데이터가 들어올 때마다 고민하던 장면 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 📊 🗂️ 😵
+      bubbles:
+      - {who: 🐰, side: left, text: '새 데이터에 컬럼이 200개예요. 뭘 어떻게 가명처리해요?'}
+      - {who: 🐻, side: right, text: '항목을 *식별 위험도*로 분류해 두면 빨라.'}
+      caption: 문제 · 컬럼이 너무 많음
+    - color: indigo
+      scene: 🆔 🎂 🩺
+      bubbles:
+      - {who: 🐰, side: left, text: '어떤 유형이 있어요?'}
+      - {who: 🐻, side: right, text: '*식별자·준식별자·민감정보* 같은 유형을 클래스로 만들어.'}
+      caption: 분류 · 위험도별 유형
+    - color: teal
+      scene: 🔗 ✂️ 📦
+      bubbles:
+      - {who: 🐰, side: left, text: '유형마다 처리 방법도 달라요?'}
+      - {who: 🐻, side: right, text: '응. 유형에 *권장 기법*(삭제, 범주화 등)을 연결해 둬.'}
+      caption: 연결 · 유형별 권장 기법
+    - color: emerald
+      sfx: 추천!
+      scene: 🤖 📋 🧑‍⚖️
+      bubbles:
+      - {who: 🐰, side: left, text: '그럼 자동으로 처리돼요?'}
+      - {who: 🐻, side: right, text: '*추천*까지야. 최종 판단과 적정성 검토는 사람이 해.'}
+      caption: 주의 · 추천과 판단은 다름
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  - file: p08-3-chat-company.png
+    kicker: 08-3 · 사내 지식 온톨로지
+    layout: chat
+    title: '"이거 담당자 누구예요?"에 *바로* 답하기'
+    subtitle: 장애 상황에서 담당자를 찾는 채팅 (가상의 대화)
+    chat_title: 💬 사내 헬프데스크 방
+    messages:
+    - {name: 주니어 서윤, avatar: 🐰, text: '결제 시스템 장애예요! 누구한테 연락해요? 문서 검색해도 안 나와요 😰'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '"*누가 담당인가*"는 문서 검색(RAG)만으론 어려워. 관계를 따라가야 하거든.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '어떤 관계요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '결제 시스템 → 담당 팀 → 당직자, 그리고 *장애 대응 문서*. 이걸 지식그래프로 이어 두면 돼.'}
+    - {name: 주니어 서윤, avatar: 🐰, text: '회사 전체를 다 넣어야 해요?'}
+    - {name: 시니어 태오, avatar: 🐻, side: right, text: '아니. *자주 묻는 질문 상위 20개*부터 해결해.'}
+    note: 핵심 개념은 사람, 팀, 시스템, 문서, 프로젝트입니다
+
+  - file: p09-1-comic-updates.png
+    kicker: 09-1 · 업데이트 노트
+    layout: comic
+    columns: 2
+    title: 새 기법은 *직접 돌려 보고* 기록한다 — 4컷
+    subtitle: 매주 쏟아지는 새 기법 소식 앞에서 (가상의 이야기)
+    panels:
+    - color: red
+      scene: 📰 📰 😵‍💫
+      bubbles:
+      - {who: 🐰, side: left, text: '새 GraphRAG 기법이 또 나왔대요! 책에 바로 넣어요?'}
+      - {who: 🐻, side: right, text: '먼저 *책의 예제에 직접 적용*해 보자.'}
+      caption: 원칙 · 먼저 실험
+    - color: indigo
+      scene: 🧪 📝 📅
+      bubbles:
+      - {who: 🐰, side: left, text: '돌려 봤어요. 어떻게 적어요?'}
+      - {who: 🐻, side: right, text: '확인한 내용만 *출처와 확인 날짜*를 붙여 기록해.'}
+      caption: 기록 · 출처와 날짜
+    - color: teal
+      scene: 📚 ⚡ 🗂️
+      bubbles:
+      - {who: 🐰, side: left, text: '1~8장도 같이 고쳐요?'}
+      - {who: 🐻, side: right, text: '1~8장은 *잘 안 변하는 개념*, 9장은 빠르게 변하는 동향. 나눠 관리해.'}
+      caption: 구분 · 개념과 동향
+    - color: emerald
+      sfx: 정리!
+      scene: 🗓️ 🧹 ✅
+      bubbles:
+      - {who: 🐰, side: left, text: '오래된 소식은요?'}
+      - {who: 🐻, side: right, text: '*분기마다 점검*해서 정리해.'}
+      caption: 관리 · 분기 점검
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
