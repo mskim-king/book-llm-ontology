@@ -12,6 +12,8 @@ RAG의 종류와 온톨로지의 관계, 앞으로의 LLM 활용 방향, 그리�
 
 ![RAG 방식별 특성 비교](../assets/p06-rag-radar.png)
 
+![어떤 RAG를, 어떻게 설계할까 — 채팅](../assets/ch06-chat-intro.png)
+
 ## 이 장의 구성
 
 [[SubPages]]

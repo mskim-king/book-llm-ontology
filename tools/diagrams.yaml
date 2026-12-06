@@ -1911,3 +1911,395 @@ diagrams:
       - {who: 🐻, side: right, text: '*분기마다 점검*해서 정리해.'}
       caption: 관리 · 분기 점검
     note: 대화는 이해를 돕기 위한 가상의 장면입니다
+
+  # ---------- 장 소개 만화 (이 장에서 배우는 것 미리 보기) ----------
+  - file: ch01-comic-intro.png
+    kicker: 01장 · 온톨로지 기초
+    layout: comic
+    columns: 2
+    title: 온톨로지는 *뜻을 고정해 주는 지도* — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🗺️ 🔗 ❓
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 온톨로지가 뭐예요?
+      - who: 🦊
+        side: right
+        text: 개념과 관계를 *컴퓨터가 읽을 수 있게* 정리한 지도야. (01-1)
+      caption: 01-1 · 온톨로지란
+    - color: emerald
+      scene: 👤 🏢 🔗
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 무엇으로 만들어요?
+      - who: 🦊
+        side: right
+        text: '*클래스·인스턴스·속성·관계* 같은 재료로 만들어. (01-2)'
+      caption: 01-2 · 구성 요소
+    - color: teal
+      scene: 🗂️ 📖 🕸️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 분류표나 용어 사전이랑은 달라요?
+      - who: 🦊
+        side: right
+        text: '*택소노미·시소러스*보다 관계와 규칙을 더 풍부하게 담아. (01-3)'
+      caption: 01-3 · 택소노미·시소러스와 차이
+    - color: amber
+      scene: 🤖 💬 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: LLM이 있는데 왜 필요해요?
+      - who: 🦊
+        side: right
+        text: LLM이 *뜻을 헷갈리지 않게* 기준을 잡아 줘. (01-4)
+      caption: 01-4 · LLM 시대의 온톨로지
+      sfx: 핵심!
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+  - file: ch02-chat-intro.png
+    kicker: 02장 · 표준과 언어
+    layout: chat
+    title: 온톨로지를 적는 *W3C 표준* 다섯 가지
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 온톨로지는 어떤 형식으로 적어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*RDF*로 사실을 트리플로 적고, *RDFS·OWL*로 개념 사이 규칙을 더해. (02-1, 02-2)'
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 부서마다 같은 걸 다른 이름으로 불러요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*SKOS*로 용어 체계를 만들면 동의어와 상하위어를 정리할 수 있어. (02-3)'
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 잘못 들어간 데이터는 어떻게 막아요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*SHACL*로 데이터가 규칙을 지키는지 검증해. (02-4)'
+    note: 표준은 W3C 명세를 근거로 실습합니다
+  - file: ch03-comic-intro.png
+    kicker: 03장 · 지식그래프와 질의
+    layout: comic
+    columns: 2
+    title: 지식그래프에 *묻는 법* 두 가지 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 🗄️ 🕸️ ⚖️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 지식그래프는 어디에 저장해요?
+      - who: 🦊
+        side: right
+        text: '*트리플스토어*와 *그래프 데이터베이스* 두 방식이 있어. (03-1)'
+      caption: 03-1 · 저장 방식
+    - color: emerald
+      scene: ❓ 🔎 📋
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 저장한 걸 어떻게 물어봐요?
+      - who: 🦊
+        side: right
+        text: 트리플스토어는 *SPARQL*로 패턴을 찾아. (03-2)
+      caption: 03-2 · SPARQL
+    - color: teal
+      scene: ⭕ ➡️ ⭕
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그래프DB는요?
+      - who: 🦊
+        side: right
+        text: '*Cypher*로 그림 그리듯 질의해. (03-3)'
+      caption: 03-3 · Cypher
+    - color: amber
+      scene: 🏭 🔗 🏢
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 직접 만들어 볼 수 있어요?
+      - who: 🦊
+        side: right
+        text: 예제 회사 데이터로 *모델링 실습*을 해 보자. (03-4)
+      caption: 03-4 · 모델링 실습
+      sfx: 실습!
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+  - file: ch04-chat-intro.png
+    kicker: 04장 · LLM으로 온톨로지 만들기
+    layout: chat
+    title: LLM이 뽑고, *사람이 확인*한다
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 문서가 수천 개인데 개념을 일일이 정리해야 해요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: LLM으로 *문서에서 개념을 추출*하고, *관계를 트리플로* 뽑을 수 있어. (04-1, 04-2)
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 이미 쓰는 분류 체계랑 겹치면요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*기존 온톨로지와 정렬·병합*하는 방법이 있어. (04-3)'
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: LLM 결과를 그대로 넣어도 돼요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 아니. *사람의 검토 절차*를 설계해서 꼭 볼 것만 사람이 봐. (04-4)
+    note: 품질을 결정하는 것은 프롬프트보다 검토 절차입니다
+  - file: ch05-comic-intro.png
+    kicker: 05장 · 온톨로지로 LLM 강화
+    layout: comic
+    columns: 2
+    title: 지식그래프로 LLM을 *더 정확하게* — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📄 📋 🧩
+      bubbles:
+      - who: 🐣
+        side: left
+        text: LLM 답이 매번 모양이 달라요.
+      - who: 🦊
+        side: right
+        text: 온톨로지로 만든 *스키마*를 주면 가지런히 추출해. (05-1)
+      caption: 05-1 · 스키마 기반 추출
+    - color: emerald
+      scene: 🔎 🕸️ 💬
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 여러 문서에 흩어진 관계를 묻고 싶어요.
+      - who: 🦊
+        side: right
+        text: '*GraphRAG*로 관계를 따라가 근거를 찾아. (05-2)'
+      caption: 05-2 · GraphRAG
+    - color: teal
+      scene: 📎 ✅ 🚫
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 그럴듯한 거짓말은 어떻게 막아요?
+      - who: 🦊
+        side: right
+        text: '*근거를 제시*하게 하면 환각이 줄어. (05-3)'
+      caption: 05-3 · 환각 줄이기
+    - color: amber
+      scene: 🤖 🧰 🗺️
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 에이전트에도 쓸 수 있어요?
+      - who: 🦊
+        side: right
+        text: 지식그래프를 *에이전트의 도구*로 주면 돼. (05-4)
+      caption: 05-4 · AI 에이전트
+      sfx: 강화!
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+  - file: ch06-chat-intro.png
+    kicker: 06장 · RAG와 LLM 시스템 설계
+    layout: chat
+    title: 어떤 RAG를, *어떻게 설계*할까
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 아키텍처 리뷰 방
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: RAG도 종류가 있어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*벡터·그래프·하이브리드* RAG가 있고 질문에 따라 쓰임이 달라. (06-1)'
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 앞으로도 온톨로지가 필요할까요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: LLM 활용이 깊어질수록 *구조화된 지식*이 더 중요해져. (06-2, 06-3)
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 그럼 우리 시스템은 어떻게 만들어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*6계층으로 설계*하고 *역할별로 모델*을 배치해. 원칙과 체크리스트도 있어. (06-4~06-6)'
+    note: 우리 조직에 맞는 지식 기반 LLM 시스템을 설계해 봅니다
+  - file: ch07-comic-intro.png
+    kicker: 07장 · 평가와 품질
+    layout: comic
+    columns: 2
+    title: '"좋아진 것 같다" 대신 *숫자로* 확인 — 4컷'
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📏 🗺️ 📊
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 온톨로지가 잘 만들어졌는지 어떻게 알아요?
+      - who: 🦊
+        side: right
+        text: '*품질 지표*로 재. (07-1)'
+      caption: 07-1 · 품질 지표
+    - color: emerald
+      scene: 🧩 ⚠️ 🔍
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 서로 모순되는 규칙이 있으면요?
+      - who: 🦊
+        side: right
+        text: '*논리적 일관성 검사*로 찾아내. (07-2)'
+      caption: 07-2 · 일관성 검사
+    - color: teal
+      scene: ❓ 📋 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: GraphRAG 효과는요?
+      - who: 🦊
+        side: right
+        text: '*평가 질문 세트*로 일반 RAG와 같은 조건에서 비교해. (07-3)'
+      caption: 07-3 · GraphRAG 평가
+    - color: amber
+      scene: 🔄 📈 📝
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 한 번 평가하면 끝이에요?
+      - who: 🦊
+        side: right
+        text: 결과를 보고 고치고 다시 재는 *개선 사이클*을 돌려.
+      caption: 원칙 · 반복 개선
+      sfx: 측정!
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+  - file: ch08-chat-intro.png
+    kicker: 08장 · 실전 프로젝트
+    layout: chat
+    title: 세 가지 온톨로지를 *직접* 만들어 보기
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 이제 실제로 만들어 보고 싶어요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 첫 번째는 *금융 온톨로지*. 기업과 공급망 관계를 담아. (08-1)
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 개인정보 쪽도 할 수 있어요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 두 번째는 *개인정보 항목 온톨로지*. 항목을 위험도로 분류하고 가명처리 기법을 추천해. (08-2)
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 회사 안에서 바로 쓸 만한 건요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 세 번째는 *사내 지식 온톨로지*. "이거 담당자 누구야?"에 답해. (08-3)
+    note: 모든 예제 데이터는 가상입니다
+  - file: ch09-comic-intro.png
+    kicker: 09장 · 최신 동향
+    layout: comic
+    columns: 2
+    title: 빠른 변화는 *기록*으로 따라간다 — 4컷
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 이야기)
+    panels:
+    - color: indigo
+      scene: 📰 ⚡ 😵
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 새 기법이 너무 빨리 나와요.
+      - who: 🦊
+        side: right
+        text: 그래서 이 장은 *변화를 기록하는 노트*야. (09-1)
+      caption: 09-1 · 업데이트 노트
+    - color: emerald
+      scene: 🧪 📝 📅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 소식은 바로 적어요?
+      - who: 🦊
+        side: right
+        text: '*직접 실험한 뒤* 출처와 확인 날짜를 붙여 적어.'
+      caption: 원칙 · 실험 후 기록
+    - color: teal
+      scene: 📚 🗂️ ⚡
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 앞 장들은 안 바뀌어요?
+      - who: 🦊
+        side: right
+        text: 1~8장은 *잘 안 변하는 개념*, 9장은 빠른 동향. 나눠 관리해.
+      caption: 구분 · 개념과 동향
+    - color: amber
+      scene: 🗓️ 🧹 ✅
+      bubbles:
+      - who: 🐣
+        side: left
+        text: 오래된 소식은요?
+      - who: 🦊
+        side: right
+        text: '*분기마다 점검*해서 정리해.'
+      caption: 관리 · 분기 점검
+      sfx: 정리!
+    note: 대화는 이해를 돕기 위한 가상의 장면입니다
+  - file: ch90-chat-intro.png
+    kicker: 90 · 부록
+    layout: chat
+    title: 막힐 때 펼쳐 보는 *부록*
+    subtitle: 이 장에서 배우는 것 미리 보기 (가상의 대화)
+    chat_title: 💬 AI 개발팀 단톡방
+    messages:
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 트리플스토어랑 그래프DB 제품이 많아서 헷갈려요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*도구 비교*에 정리해 뒀어. (90-1)'
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: IRI, 리터럴… 용어가 자꾸 헷갈려요.
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: '*용어집*에서 바로 찾아봐. (90-2)'
+    - name: 기획자 하늘
+      avatar: 🐣
+      text: 본문 읽다 막히면요?
+    - name: 선배 도윤
+      avatar: 🦊
+      side: right
+      text: 부록부터 펼쳐 보고 *해당 장*으로 돌아가.
+    note: 도구 정보는 빠르게 바뀌니 확인 날짜를 함께 보세요
