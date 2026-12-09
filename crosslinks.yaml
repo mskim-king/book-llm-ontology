@@ -55,3 +55,33 @@ pages:
       id: 496550
       chapter: '01'
       why: 개인정보 항목 분류의 법적 기준
+  10-4-compliance:
+  - to:
+    - book: pseudonym
+      id: 511580
+      chapter: '03'
+      why: 외부 제공 전 가명처리 절차
+    - book: pseudonym
+      id: 511585
+      chapter: '06'
+      why: 처리 기록을 남기고 보관하는 방법
+  11-2-mcp-server:
+  - to:
+    - book: ai
+      id: 496535
+      chapter: '07'
+      why: MCP가 무엇이고 어떻게 연결하는지
+    - book: ai
+      id: 496534
+      chapter: '07'
+      why: AI 에이전트의 기본 개념
+  11-4-text-to-query:
+  - to:
+    - book: ai
+      id: 496540
+      chapter: '08'
+      why: AI가 만든 결과를 검증하는 체크리스트
+    - book: ai
+      id: 496189
+      chapter: '01'
+      why: LLM이 지어내는 이유와 검증 습관
