@@ -106,6 +106,26 @@ chapters:
     pages:
       - { slug: updates, title: 기법·도구 업데이트 노트, tags: [동향] }
 
+  - id: "10"
+    slug: use-cases
+    title: 활용 사례로 이해하기
+    summary: 이커머스·제조·의약품·규정 준수 네 분야에서 온톨로지가 실제로 어떤 문제를 푸는지, 실행 가능한 작은 예제로 확인합니다.
+    pages:
+      - { slug: ecommerce,  title: "이커머스: 상품 지식그래프로 호환 상품 찾기", tags: [활용사례, 이커머스], template: code }
+      - { slug: factory,    title: "제조: 설비 고장 원인 추적", tags: [활용사례, 제조], template: code }
+      - { slug: medicine,   title: "의약품: 성분 중복·주의 조합 확인", tags: [활용사례, 의료], template: code }
+      - { slug: compliance, title: "규정 준수: 사내 규정을 SHACL로 자동 점검", tags: [활용사례, 검증], template: code }
+
+  - id: "11"
+    slug: hot-topics
+    title: 요즘 주목받는 주제
+    summary: 행동하는 온톨로지, MCP로 지식그래프 연결, 에이전트 기억을 위한 시간 지식그래프, 자연어를 그래프 질의로 바꾸기 등 최근 관심이 큰 주제를 예제로 다룹니다.
+    pages:
+      - { slug: action-ontology, title: "'행동하는' 온톨로지: 객체·링크·액션", tags: [동향, 운영], template: code }
+      - { slug: mcp-server,      title: MCP로 지식그래프를 AI 도구에 연결하기, tags: [동향, MCP, 에이전트], template: code }
+      - { slug: agent-memory,    title: 에이전트 기억을 위한 시간 지식그래프, tags: [동향, 에이전트, 기억], template: code }
+      - { slug: text-to-query,   title: "자연어 질문을 SPARQL로: LLM 질의 검사하기", tags: [동향, 질의, 검증], template: code }
+
   - id: "90"
     slug: appendix
     title: 부록

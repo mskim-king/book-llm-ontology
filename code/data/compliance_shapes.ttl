@@ -1,0 +1,27 @@
+# 10-4 규정을 SHACL 형태(shape)로 옮긴 것 — ex:clause 로 어느 조항인지 연결
+@prefix ex:  <http://example.org/comp#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:RetentionShape a sh:NodeShape ; ex:clause ex:Rule12 ;
+  sh:targetSubjectsOf ex:retentionMonths ;
+  sh:sparql [ sh:message "보관 기간 {?v}개월 — 36개월 초과" ;
+    sh:select """SELECT $this ?v WHERE { $this <http://example.org/comp#kind> <http://example.org/comp#CallRecording> ;
+                 <http://example.org/comp#retentionMonths> ?v . FILTER (?v > 36) }""" ] .
+
+ex:EncryptShape a sh:NodeShape ; ex:clause ex:Rule15 ;
+  sh:targetSubjectsOf ex:hasField ;
+  sh:sparql [ sh:message "고유식별정보가 있는데 암호화하지 않음" ;
+    sh:select """SELECT $this WHERE { $this <http://example.org/comp#hasField> ?f .
+                 ?f a <http://example.org/comp#UniqueIdField> .
+                 $this <http://example.org/comp#encrypted> false . }""" ] .
+
+ex:ShareShape a sh:NodeShape ; ex:clause ex:Rule21 ;
+  sh:targetSubjectsOf ex:sharedExternally ;
+  sh:sparql [ sh:message "외부 제공 데이터인데 가명처리하지 않음" ;
+    sh:select """SELECT $this WHERE { $this <http://example.org/comp#sharedExternally> true ;
+                 <http://example.org/comp#pseudonymized> false . }""" ] .
+
+ex:OwnerShape a sh:NodeShape ; ex:clause ex:Rule30 ;
+  sh:targetClass ex:Dataset ;
+  sh:property [ sh:path ex:owner ; sh:minCount 1 ; sh:message "책임 부서가 지정되지 않음" ] .

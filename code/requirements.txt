@@ -1,2 +1,3 @@
 rdflib>=7.0
 pyshacl>=0.25
+mcp>=2.3  # 18_kg_mcp_server.py 에만 필요 (Python 3.11 이상)

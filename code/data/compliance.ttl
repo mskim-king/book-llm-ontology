@@ -1,0 +1,23 @@
+# 10-4 규정 준수 예제 — 데이터 목록(카탈로그)과 사내 규정 (회사·규정 조항은 모두 가상)
+@prefix ex:   <http://example.org/comp#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# 사내 규정 조항 (가상)
+ex:Rule12 rdfs:label "개인정보 처리 지침 제12조" ; ex:text "상담 녹음 파일은 3년(36개월)을 넘겨 보관하지 않는다." .
+ex:Rule15 rdfs:label "개인정보 처리 지침 제15조" ; ex:text "고유식별정보 항목이 있는 데이터는 암호화해 저장한다." .
+ex:Rule21 rdfs:label "개인정보 처리 지침 제21조" ; ex:text "외부에 제공하는 데이터는 가명처리를 거친다." .
+ex:Rule30 rdfs:label "데이터 관리 지침 제30조" ; ex:text "모든 데이터에는 책임 부서를 지정한다." .
+
+# 데이터 목록
+ex:D1 a ex:Dataset ; rdfs:label "콜센터 상담 녹음" ; ex:kind ex:CallRecording ; ex:retentionMonths 60 ;
+      ex:owner "고객지원팀" ; ex:encrypted true .
+ex:D2 a ex:Dataset ; rdfs:label "회원 정보" ; ex:hasField ex:ResidentNo , ex:Phone ; ex:encrypted false ;
+      ex:owner "회원팀" .
+ex:D3 a ex:Dataset ; rdfs:label "제휴사 제공용 구매 이력" ; ex:sharedExternally true ; ex:pseudonymized false ;
+      ex:encrypted true .
+ex:D4 a ex:Dataset ; rdfs:label "매장 방문 통계" ; ex:sharedExternally true ; ex:pseudonymized true ;
+      ex:owner "마케팅팀" ; ex:encrypted false .
+
+ex:ResidentNo a ex:UniqueIdField ; rdfs:label "주민등록번호" .
+ex:Phone rdfs:label "휴대전화번호" .

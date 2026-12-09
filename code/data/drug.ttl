@@ -1,0 +1,22 @@
+# 10-3 의약품 예제 데이터 — 모든 제품·성분·상호작용은 교육용 가상 데이터입니다 (실제 의약 정보 아님)
+@prefix ex:   <http://example.org/drug#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# 성분 분류 체계 (WHO ATC처럼 '큰 분류 → 작은 분류 → 성분' 계층을 흉내 낸 가상 분류)
+ex:Analgesic   rdfs:label "진통 계열" .
+ex:GroupAlpha  rdfs:subClassOf ex:Analgesic ; rdfs:label "알파 계열 진통 성분" .
+ex:GroupBeta   rdfs:subClassOf ex:Analgesic ; rdfs:label "베타 계열 진통 성분" .
+ex:Sedating    rdfs:label "졸음 유발 계열" .
+ex:Alphanol  a ex:Ingredient ; rdfs:subClassOf ex:GroupAlpha ; rdfs:label "알파놀" .
+ex:Alphamin  a ex:Ingredient ; rdfs:subClassOf ex:GroupAlpha ; rdfs:label "알파민" .
+ex:Betaprofen a ex:Ingredient ; rdfs:subClassOf ex:GroupBeta ; rdfs:label "베타프로펜" .
+ex:Somnil    a ex:Ingredient ; rdfs:subClassOf ex:Sedating ; rdfs:label "솜닐" .
+
+# 계열 단위 주의 규칙 (가상): 하위 성분 모두에 적용됨
+ex:GroupAlpha ex:cautionWith ex:Sedating .
+
+# 제품과 성분 (가상)
+ex:P1 rdfs:label "두통약 가" ; ex:contains ex:Alphanol .
+ex:P2 rdfs:label "종합감기약 나" ; ex:contains ex:Alphanol , ex:Somnil .
+ex:P3 rdfs:label "근육통약 다" ; ex:contains ex:Betaprofen .
+ex:P4 rdfs:label "치통약 라" ; ex:contains ex:Alphamin .

@@ -1,0 +1,21 @@
+# 10-1 이커머스 예제 데이터 (모든 상품·브랜드는 가상입니다)
+@prefix ex:     <http://example.org/shop#> .
+@prefix schema: <https://schema.org/> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------- 스키마 ----------
+ex:Laptop  rdfs:subClassOf schema:Product ; rdfs:label "노트북"@ko .
+ex:Charger rdfs:subClassOf schema:Product ; rdfs:label "충전기"@ko .
+ex:connector   rdfs:label "단자"@ko .
+ex:watt        rdfs:label "출력(W)"@ko .
+ex:needWatt    rdfs:label "필요 출력(W)"@ko .
+
+# ---------- 상품 ----------
+ex:N1 a ex:Laptop ; schema:name "가벼운 노트북 N1" ; ex:connector "USB-C PD" ; ex:needWatt 65 ; schema:category "노트북" .
+ex:N2 a ex:Laptop ; schema:name "게이밍 노트북 N2" ; ex:connector "DC 원형 19V" ; ex:needWatt 180 ; schema:category "노트북" .
+
+ex:C1 a ex:Charger ; schema:name "USB-C 65W 충전기" ; ex:connector "USB-C PD" ; ex:watt 65 ; ex:inStock false .
+ex:C2 a ex:Charger ; schema:name "USB-C 100W 충전기" ; ex:connector "USB-C PD" ; ex:watt 100 ; ex:inStock true .
+ex:C3 a ex:Charger ; schema:name "USB-C 30W 휴대폰 충전기" ; ex:connector "USB-C PD" ; ex:watt 30 ; ex:inStock true .
+ex:C4 a ex:Charger ; schema:name "노트북 충전기 19V 180W 어댑터" ; ex:connector "DC 원형 19V" ; ex:watt 180 ; ex:inStock true .

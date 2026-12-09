@@ -1,0 +1,31 @@
+# 10-2 제조 예제 데이터 (모든 설비·센서·사건은 가상입니다)
+@prefix ex:   <http://example.org/factory#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# 설비 구조: 라인 → 설비 → 부품, 설비 사이 흐름
+ex:Line1 rdfs:label "1라인" ; ex:hasEquipment ex:Press1 , ex:Conveyor1 , ex:Packer1 .
+ex:Press1    rdfs:label "프레스 P1" ; ex:hasPart ex:Pump1 , ex:Motor1 ; ex:feeds ex:Conveyor1 .
+ex:Conveyor1 rdfs:label "컨베이어 CV1" ; ex:hasPart ex:Motor2 ; ex:feeds ex:Packer1 .
+ex:Packer1   rdfs:label "포장기 K1" .
+ex:Pump1  rdfs:label "유압펌프 HP1" .
+ex:Motor1 rdfs:label "모터 M1" .
+ex:Motor2 rdfs:label "모터 M2" .
+
+# 센서: 무엇을 감시하고 어떤 증상을 알리는가
+ex:S1 rdfs:label "진동센서 S1" ; ex:monitors ex:Motor1 .
+ex:S2 rdfs:label "온도센서 S2" ; ex:monitors ex:Pump1 .
+ex:S3 rdfs:label "압력센서 S3" ; ex:monitors ex:Pump1 .
+ex:S4 rdfs:label "진동센서 S4" ; ex:monitors ex:Motor2 .
+
+# 고장 모드: 어느 부품에 생기고 어떤 증상으로 드러나는가
+ex:Leak    rdfs:label "유압유 누유" ; ex:affects ex:Pump1 ; ex:symptom ex:PressureDrop , ex:TempRise .
+ex:Clog    rdfs:label "필터 막힘" ;  ex:affects ex:Pump1 ; ex:symptom ex:PressureDrop , ex:NoiseRise .
+ex:Bearing rdfs:label "베어링 마모" ; ex:affects ex:Motor1 , ex:Motor2 ; ex:symptom ex:VibRise , ex:TempRise .
+ex:PressureDrop rdfs:label "압력 저하" .
+ex:TempRise     rdfs:label "온도 상승" .
+ex:NoiseRise    rdfs:label "소음 증가" .
+ex:VibRise      rdfs:label "진동 증가" .
+
+# 오늘 들어온 알람
+ex:A1 ex:fromSensor ex:S3 ; ex:observed ex:PressureDrop ; ex:time "09:12" .
+ex:A2 ex:fromSensor ex:S2 ; ex:observed ex:TempRise ; ex:time "09:15" .
