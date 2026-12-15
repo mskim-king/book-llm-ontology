@@ -1,5 +1,6 @@
 # 표지 설정 — 수정 후 python tools/build_cover.py
 vol: 4
+series: AI 시대 데이터 실무 7부작
 title: "LLM × *온톨로지*|무엇을 해야할까?"
 title_size: 104
 primary: violet
