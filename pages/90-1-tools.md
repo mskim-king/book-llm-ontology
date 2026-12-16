@@ -64,6 +64,14 @@ python code/01_rdf_basics.py
 
 모든 예제는 GitHub Actions로 자동 실행 검사를 합니다.
 
+<!-- crosslinks:start -->
+[[TIP("📚 시리즈 함께 보기")]]
+
+- 『깃허브 사용법 총정리』 [04-1. 🟡 Actions가 하는 일: 올리면 알아서 검사하기](https://wikidocs.net/517042) — 예제를 올리면 자동으로 검사하는 GitHub Actions의 기본
+
+[[/TIP]]
+<!-- crosslinks:end -->
+
 ## 근거·출처
 
 | 도구 | 공식 사이트 |

@@ -85,3 +85,9 @@ pages:
       id: 496189
       chapter: '01'
       why: LLM이 지어내는 이유와 검증 습관
+  90-1-tools:
+  - to:
+    - book: github
+      id: 517042
+      chapter: '04'
+      why: 예제를 올리면 자동으로 검사하는 GitHub Actions의 기본
