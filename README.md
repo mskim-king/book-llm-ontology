@@ -33,9 +33,9 @@
 | 11. 요즘 주목받는 주제 | 행동하는 온톨로지, MCP로 지식그래프 연결, 에이전트 기억을 위한 시간 지식그래프, 자연어를 그래프 질의로 바꾸기 등 최근 관심이 큰 주제를 예제로 다룹니다. |
 | 90. 부록 | 도구 비교와 용어집을 모았습니다. |
 
-## 「AI 시대 데이터 실무 7부작」 시리즈
+## 「AI 시대 데이터 실무 8부작」 시리즈
 
-시리즈 전체 소개: [AI 시대 데이터 실무 7부작](https://wikidocs.net/wiki/9013/)
+시리즈 전체 소개: [AI 시대 데이터 실무 8부작](https://wikidocs.net/wiki/9013/)
 
 - [AI 300% 활용법](https://wikidocs.net/book/22293)
 - [가명정보 A to Z](https://wikidocs.net/book/22299)
@@ -43,6 +43,7 @@
 - [영화 속 AI 비서, 내 컴퓨터에 들이기](https://wikidocs.net/book/22536)
 - [말로 만드는 프로그램: 클로드 바이브코딩 시작 가이드](https://wikidocs.net/book/22595)
 - [깃허브 사용법 총정리: 기본 명령부터 Actions·Copilot·Codespaces까지](https://wikidocs.net/book/22610)
+- [클로드 스킬로 일 잘하기](https://wikidocs.net/book/22639)
 
 ## 저자
 
