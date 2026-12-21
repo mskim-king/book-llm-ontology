@@ -26,6 +26,7 @@ BOOKS = {  # key: (위키독스 책 번호, 책 이름)
     "ontology": (22298, "LLM × 온톨로지 무엇을 해야할까?"),
     "github": (22610, "깃허브 사용법 총정리"),
     "skills": (22639, "클로드 스킬로 일 잘하기"),
+    "pickle": (22700, "AI 에이전트에게 일 맡기기"),
 }
 START, END = "<!-- crosslinks:start -->", "<!-- crosslinks:end -->"
 ANCHORS = ("## 실무 체크포인트", "## 근거·출처", "## 관련 페이지")
