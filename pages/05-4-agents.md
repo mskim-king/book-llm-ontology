@@ -74,7 +74,7 @@ MCP(Model Context Protocol)는 AI 애플리케이션이 외부 도구·데이터
 <!-- crosslinks:start -->
 [[TIP("📚 시리즈 함께 보기")]]
 
-- 『AI 에이전트에게 일 맡기기』 [AI 에이전트에게 일 맡기기 (책)](https://wikidocs.net/book/22700) — 일상용 에이전트가 하는 일과 한계
+- 『AI 에이전트에게 일 맡기기』 [01-1. 에이전트란 무엇인가: 대화하는 AI와 대신 행동하는 AI](https://wikidocs.net/521636) — 일상용 에이전트가 하는 일과 한계
 
 [[/TIP]]
 <!-- crosslinks:end -->
