@@ -67,7 +67,7 @@ python code/01_rdf_basics.py
 <!-- crosslinks:start -->
 [[TIP("📚 시리즈 함께 보기")]]
 
-- 『깃허브 사용법 총정리』 [깃허브 사용법 총정리 (책)](https://wikidocs.net/book/22610) — 예제를 올리면 자동으로 검사하는 GitHub Actions의 기본
+- 『깃허브 사용법 총정리』 [04-1. 🟡 Actions가 하는 일: 올리면 알아서 검사하기](https://wikidocs.net/517042) — 예제를 올리면 자동으로 검사하는 GitHub Actions의 기본
 
 [[/TIP]]
 <!-- crosslinks:end -->
