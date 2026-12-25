@@ -2698,3 +2698,156 @@ diagrams:
       - { icon: "✂️", title: 결과 수, desc: "LIMIT 없으면\n*50* 자동 추가", color: indigo }
       - { icon: "✅", title: 실행, desc: "5개 중 2개 통과\n결과와 함께 답변", color: emerald }
     note: "code/20_text_to_sparql.py 실행 결과"
+
+  # ───────────── 장 한눈에 보기 ─────────────
+
+  - file: p01-0-cards-map.png
+    kicker: 01 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*온톨로지 기초*"
+    subtitle: "개념"
+    cards:
+      - { icon: "🧭", title: "1. 온톨로지란", desc: "*개념의 약속*", ex: "정의", color: cyan }
+      - { icon: "🧱", title: "2. 클래스·속성·관계", desc: "*구성 요소*", ex: "개념", color: amber }
+      - { icon: "🗂️", title: "3. 택소노미·시소러스", desc: "*차이*", ex: "비교", color: emerald }
+      - { icon: "🤖", title: "4. LLM 시대의 온톨로지", desc: "*필요한 이유*", ex: "배경", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p02-0-cards-map.png
+    kicker: 02 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*표준과 언어*"
+    subtitle: "W3C 표준"
+    cards:
+      - { icon: "🔺", title: "1. RDF와 트리플", desc: "*주어·술어·목적어*", ex: "기본", color: cyan }
+      - { icon: "🧬", title: "2. RDFS와 OWL", desc: "*의미 더하기*", ex: "추론", color: amber }
+      - { icon: "📖", title: "3. SKOS", desc: "*용어 체계*", ex: "분류", color: emerald }
+      - { icon: "✅", title: "4. SHACL", desc: "*데이터 검증*", ex: "규칙", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p03-0-cards-map.png
+    kicker: 03 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*지식그래프와 질의*"
+    subtitle: "저장하고 묻기"
+    cards:
+      - { icon: "🗄️", title: "1. 트리플스토어", desc: "*그래프 DB와 비교*", ex: "저장", color: cyan }
+      - { icon: "🔎", title: "2. SPARQL", desc: "*기초 질의*", ex: "문법", color: amber }
+      - { icon: "🕸️", title: "3. Cypher", desc: "*기초 질의*", ex: "문법", color: emerald }
+      - { icon: "🛠️", title: "4. 모델링 실습", desc: "*지식그래프 만들기*", ex: "실습", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p04-0-cards-map.png
+    kicker: 04 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*LLM으로 온톨로지 만들기*"
+    subtitle: "자동화"
+    cards:
+      - { icon: "📄", title: "1. 개념 추출", desc: "*문서에서*", ex: "LLM", color: cyan }
+      - { icon: "🔗", title: "2. 관계 추출", desc: "*트리플 생성*", ex: "LLM", color: amber }
+      - { icon: "🧩", title: "3. 정렬·병합", desc: "*기존 온톨로지와*", ex: "맞추기", color: emerald }
+      - { icon: "👀", title: "4. 사람의 검토", desc: "*절차 설계*", ex: "품질", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p05-0-cards-map.png
+    kicker: 05 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*온톨로지로 LLM 강화*"
+    subtitle: "함께 쓰기"
+    cards:
+      - { icon: "📋", title: "1. 스키마 기반 추출", desc: "*정보 추출*", ex: "구조화", color: cyan }
+      - { icon: "🕸️", title: "2. GraphRAG", desc: "*이해와 구현*", ex: "검색", color: amber }
+      - { icon: "📌", title: "3. 환각 줄이기", desc: "*근거 제시*", ex: "출처", color: emerald }
+      - { icon: "🤖", title: "4. 온톨로지 에이전트", desc: "*AI 에이전트*", ex: "활용", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p06-0-cards-map.png
+    kicker: 06 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*RAG와 시스템 설계*"
+    subtitle: "설계"
+    cards:
+      - { icon: "🧭", title: "1. RAG 한눈에", desc: "*벡터·그래프·하이브리드*", ex: "비교", color: cyan }
+      - { icon: "🔭", title: "2. LLM 활용 전망", desc: "*앞으로*", ex: "방향", color: amber }
+      - { icon: "🏗️", title: "3. 온톨로지의 중요성", desc: "*구축*", ex: "이유", color: emerald }
+      - { icon: "📐", title: "4. 설계 방법", desc: "*원하는 시스템*", ex: "단계", color: violet }
+      - { icon: "🎭", title: "5. 역할별 모델", desc: "*활용법*", ex: "역할", color: red }
+      - { icon: "✅", title: "6. 설계 원칙", desc: "*체크리스트*", ex: "점검", color: cyan }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p07-0-cards-map.png
+    kicker: 07 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*평가와 품질*"
+    subtitle: "점검"
+    cards:
+      - { icon: "📏", title: "1. 품질 지표", desc: "*온톨로지*", ex: "측정", color: cyan }
+      - { icon: "🧠", title: "2. 논리적 일관성", desc: "*검사*", ex: "추론", color: amber }
+      - { icon: "📊", title: "3. GraphRAG 평가", desc: "*성능*", ex: "측정", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p08-0-cards-map.png
+    kicker: 08 · 한눈에
+    layout: cards
+    columns: 3
+    title: "*실전 프로젝트*"
+    subtitle: "만들어 보기"
+    cards:
+      - { icon: "💹", title: "1. 금융 온톨로지", desc: "*구축*", ex: "프로젝트", color: cyan }
+      - { icon: "🔐", title: "2. 개인정보 항목", desc: "*온톨로지*", ex: "프로젝트", color: amber }
+      - { icon: "🏢", title: "3. 사내 지식", desc: "*온톨로지*", ex: "프로젝트", color: emerald }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p09-0-cards-map.png
+    kicker: 09 · 한눈에
+    layout: cards
+    columns: 1
+    title: "*최신 동향*"
+    subtitle: "바뀌는 것"
+    cards:
+      - { icon: "📰", title: "1. 업데이트 노트", desc: "*기법·도구*", ex: "기록", color: cyan }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p10-0-cards-map.png
+    kicker: 10 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*활용 사례*"
+    subtitle: "사례로 이해"
+    cards:
+      - { icon: "🛒", title: "1. 이커머스", desc: "*호환 상품 찾기*", ex: "상품 지식그래프", color: cyan }
+      - { icon: "🏭", title: "2. 제조", desc: "*설비 고장 원인*", ex: "추적", color: amber }
+      - { icon: "💊", title: "3. 의약품", desc: "*성분 중복·주의 조합*", ex: "확인", color: emerald }
+      - { icon: "📜", title: "4. 규정 준수", desc: "*SHACL로 점검*", ex: "자동화", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p11-0-cards-map.png
+    kicker: 11 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*주목받는 주제*"
+    subtitle: "최신 흐름"
+    cards:
+      - { icon: "🎬", title: "1. 행동하는 온톨로지", desc: "*객체·링크·액션*", ex: "개념", color: cyan }
+      - { icon: "🔌", title: "2. MCP로 연결", desc: "*지식그래프를 도구로*", ex: "AI 도구", color: amber }
+      - { icon: "🧠", title: "3. 에이전트 기억", desc: "*시간 지식그래프*", ex: "기억", color: emerald }
+      - { icon: "🔍", title: "4. 질문을 SPARQL로", desc: "*LLM 질의 검사*", ex: "검증", color: violet }
+    note: "번호는 이 장의 쪽 순서입니다"
+
+  - file: p90-0-cards-map.png
+    kicker: 90 · 한눈에
+    layout: cards
+    columns: 2
+    title: "*찾아보는 쪽*"
+    subtitle: "부록"
+    cards:
+      - { icon: "🧰", title: "1. 도구 비교", desc: "*한눈에*", ex: "선택", color: cyan }
+      - { icon: "🔤", title: "2. 용어집", desc: "*쉬운 풀이*", ex: "찾아보기", color: amber }
+    note: "번호는 이 장의 쪽 순서입니다"
